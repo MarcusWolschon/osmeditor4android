@@ -165,6 +165,7 @@ Note: OAuth will work for both the OSMF-operated standard API and the developmen
  * Use the pinch-to-zoom multi-touch gesture.
  * Use the on-screen zoom controls.
  * Use the volume buttons of your Android device.
+ * Use the double-tap-and-slide gesture for one-handed zoom: keep your finger on the screen after the second tap, then slide up to zoom out or down to zoom in.
 
 ### How can I add a custom (aerial/satellite) imagery layer
 
