@@ -5063,43 +5063,43 @@ public class Logic {
     }
 
     /**
-     * Show a snackbar indicating how many unread mails are on the server
+     * Show a snackbar indicating how many unread mails or/and notifications are on the server
+     * 
+     * Historically this just checked for mail.
      * 
      * @param activity activity calling this method
      * @param server current server configuration
      */
     public void checkForMail(@NonNull final FragmentActivity activity, @NonNull final Server server) {
-        new ExecutorTask<Void, Void, Integer>(executorService, uiHandler) {
+        new ExecutorTask<Void, Void, UserDetails>(executorService, uiHandler) {
             @Override
-            protected Integer doInBackground(Void params) {
-                int result = 0;
-
-                UserDetails userDetails = server.getUserDetails();
-                if (userDetails != null) {
-                    result = userDetails.getUnreadMessages();
-                }
-                return result;
+            protected UserDetails doInBackground(Void params) {
+                return server.getUserDetails();
             }
 
             @Override
-            protected void onPostExecute(Integer result) {
-                if (result > 0) {
-                    try {
-                        if (activity != null) {
-                            ScreenMessage.barInfo(activity, activity.getResources().getQuantityString(R.plurals.toast_unread_mail, result, result),
-                                    R.string.read_mail, v -> {
-                                        try {
-                                            activity.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(Urls.OSM_LOGIN)));
-                                        } catch (Exception ex) {
-                                            // never crash
-                                            Log.e(DEBUG_TAG, "Linking to the OSM login page failed " + ex.getMessage());
-                                        }
-                                    });
-                        }
-                    } catch (java.util.IllegalFormatFlagsException iffex) {
-                        // do nothing ... this is stop bugs in the Android format parsing crashing the upload, happens
-                        // at least with the PL string
+            protected void onPostExecute(UserDetails result) {
+                if (result == null || activity == null) {
+                    Log.e(DEBUG_TAG, "Problem getting user details or no activity");
+                    return;
+                }
+                try {
+                    final int unread = result.getUnreadMessages() + result.getUnreadNotifications();
+                    if (unread == 0) {
+                        return; // nothing to do
                     }
+                    ScreenMessage.barInfo(activity, activity.getResources().getQuantityString(R.plurals.toast_unread_mail, unread, unread), R.string.read_mail,
+                            v -> {
+                                try {
+                                    activity.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(Urls.OSM_LOGIN)));
+                                } catch (Exception ex) {
+                                    // never crash
+                                    Log.e(DEBUG_TAG, "Linking to the OSM login page failed " + ex.getMessage());
+                                }
+                            });
+                } catch (java.util.IllegalFormatFlagsException iffex) {
+                    // do nothing ... this is stop bugs in the Android format parsing crashing the upload, happens
+                    // at least with the PL string
                 }
             }
         }.execute();
