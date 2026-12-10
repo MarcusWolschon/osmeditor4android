@@ -84,6 +84,7 @@ public class ApiTest {
     private static final String DOWNLOAD1_FIXTURE         = "download1";
     private static final String CAPABILITIES1_FIXTURE     = "capabilities1";
     private static final String TEST1_OSM_FIXTURE         = "test1.osm";
+    private static final String USER_DETAILS              = "userdetails";
 
     static final String GENERATOR_NAME = "vesupucci test";
 
@@ -712,5 +713,21 @@ public class ApiTest {
         } catch (InterruptedException e) {
             fail(e.getMessage());
         }
+    }
+    
+    /**
+     * get a UserDetails record
+     */
+    @Test
+    public void getUserDetails() {
+        mockServer.enqueue(USER_DETAILS);
+        final Server s = new Server(ApplicationProvider.getApplicationContext(), prefDB.getCurrentAPI(), GENERATOR_NAME);
+        UserDetails userDetails = s.getUserDetails();
+        assertNotNull(userDetails);
+        assertEquals("SimonDev", userDetails.getDisplayName() );
+        assertEquals(userDetails.getReceivedMessages(), 3);
+        assertEquals(userDetails.getSentMessages(), 1);
+        assertEquals(userDetails.getUnreadMessages(), 2);
+        assertEquals(userDetails.getUnreadNotifications(), 42);
     }
 }

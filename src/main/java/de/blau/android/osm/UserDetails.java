@@ -1,5 +1,7 @@
 package de.blau.android.osm;
 
+import static de.blau.android.contract.Constants.LOG_TAG_LEN;
+
 import java.io.IOException;
 
 import org.xmlpull.v1.XmlPullParser;
@@ -17,20 +19,23 @@ import androidx.annotation.NonNull;
  *
  */
 public class UserDetails {
-    private static final String DEBUG_TAG = UserDetails.class.getSimpleName().substring(0, Math.min(23, UserDetails.class.getSimpleName().length()));
+    private static final int    TAG_LEN   = Math.min(LOG_TAG_LEN, UserDetails.class.getSimpleName().length());
+    private static final String DEBUG_TAG = UserDetails.class.getSimpleName().substring(0, TAG_LEN);
 
-    private static final String SENT_ELEMENT      = "sent";
-    private static final String UNREAD_ATTR       = "unread";
-    private static final String COUNT_ATTR        = "count";
-    private static final String RECEIVED_ELEMENT  = "received";
-    private static final String MESSAGES_ELEMENT  = "messages";
-    private static final String USER_ELEMENT      = "user";
-    private static final String DISPLAY_NAME_ATTR = "display_name";
+    private static final String SENT_ELEMENT          = "sent";
+    private static final String UNREAD_ATTR           = "unread";
+    private static final String COUNT_ATTR            = "count";
+    private static final String RECEIVED_ELEMENT      = "received";
+    private static final String MESSAGES_ELEMENT      = "messages";
+    private static final String NOTIFICATIONS_ELEMENT = "notifications";
+    private static final String USER_ELEMENT          = "user";
+    private static final String DISPLAY_NAME_ATTR     = "display_name";
 
-    private String displayName = "unknown";
-    private int    received    = 0;
-    private int    unread      = 0;
-    private int    sent        = 0;
+    private String displayName         = "unknown";
+    private int    receivedMessages    = 0;
+    private int    unreadMessages      = 0;
+    private int    sentMessages        = 0;
+    private int    unreadNotifications = 0;
 
     /**
      * @return the display_name
@@ -47,47 +52,70 @@ public class UserDetails {
     }
 
     /**
-     * @return the received
+     * @return the received messages
      */
     public int getReceivedMessages() {
-        return received;
+        return receivedMessages;
     }
 
     /**
-     * @param received the received to set
+     * @param received the received messages to set
      */
     public void setReceivedMessages(int received) {
-        this.received = received;
+        receivedMessages = received;
     }
 
     /**
-     * @return the unread
+     * @return the unread messages
      */
     public int getUnreadMessages() {
-        return unread;
+        return unreadMessages;
     }
 
     /**
-     * @param unread the unread to set
+     * @param unread the unread messages to set
      */
     public void setUnreadMessages(int unread) {
-        this.unread = unread;
+        unreadMessages = unread;
     }
 
     /**
-     * @return the sent
+     * @return the sent messages
      */
     public int getSentMessages() {
-        return sent;
+        return sentMessages;
     }
 
     /**
-     * @param sent the sent to set
+     * @param sent the sent messages to set
      */
     public void setSentMessages(int sent) {
-        this.sent = sent;
+        sentMessages = sent;
     }
 
+    /**
+     * @return the unread notifications count
+     */
+    public int getUnreadNotifications() {
+        return unreadNotifications;
+    }
+
+    /**
+     * @param unread the unread notifications count to set
+     */
+    public void setUnreadNotifications(int unread) {
+        unreadNotifications = unread;
+    }
+
+    /**
+     * Parse the incoming UserDetails 
+     * 
+     * @param parser the parser instance
+     * @return an UserDetails object
+     * @throws NumberFormatException
+     * @throws XmlPullParserException
+     * @throws IOException
+     */
     @NonNull
     static UserDetails fromXml(@NonNull XmlPullParser parser) throws NumberFormatException, XmlPullParserException, IOException {
         int eventType;
@@ -107,17 +135,39 @@ public class UserDetails {
             }
             if (messages) {
                 if (eventType == XmlPullParser.START_TAG && RECEIVED_ELEMENT.equals(tagName)) {
-                    result.setReceivedMessages(Integer.parseInt(parser.getAttributeValue(null, COUNT_ATTR)));
+                    result.setReceivedMessages(getIntAttribute(parser, COUNT_ATTR));
                     Log.d(DEBUG_TAG, "getUserDetails received " + result.getReceivedMessages());
-                    result.setUnreadMessages(Integer.parseInt(parser.getAttributeValue(null, UNREAD_ATTR)));
+                    result.setUnreadMessages(getIntAttribute(parser, UNREAD_ATTR));
                     Log.d(DEBUG_TAG, "getUserDetails unread " + result.getUnreadMessages());
                 }
                 if (eventType == XmlPullParser.START_TAG && SENT_ELEMENT.equals(tagName)) {
-                    result.setSentMessages(Integer.parseInt(parser.getAttributeValue(null, COUNT_ATTR)));
+                    result.setSentMessages(getIntAttribute(parser, COUNT_ATTR));
                     Log.d(DEBUG_TAG, "getUserDetails sent " + result.getSentMessages());
                 }
             }
+            if (eventType == XmlPullParser.START_TAG && NOTIFICATIONS_ELEMENT.equals(tagName)) {
+                result.setUnreadNotifications(getIntAttribute(parser, UNREAD_ATTR));
+            }
         }
         return result;
+    }
+
+    /**
+     * Get an int value from an attribute
+     * 
+     * @param parser the parser instance
+     * @param attr the attribute name
+     * @return the value or 0 if it can't be found or is invalid
+     */
+    private static int getIntAttribute(@NonNull XmlPullParser parser, @NonNull String attr) {
+        String value = parser.getAttributeValue(null, attr);
+        if (value != null) {
+            try {
+                return Integer.parseInt(value);
+            } catch (NumberFormatException nfex) {
+                Log.e(DEBUG_TAG, "Illegal " + attr + " value " + value, nfex);
+            }
+        }
+        return 0;
     }
 }
