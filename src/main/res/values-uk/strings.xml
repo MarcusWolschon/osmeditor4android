@@ -302,6 +302,7 @@
   <string name="tag_editor_name_suggestion">Підказувати назви</string>
   <string name="tag_editor_name_suggestion_overwrite_message">Підказки можуть замінювати значення деяких теґів на більш поширені.</string>
   <!--Search/Find place dialog-->
+  <string name="find_place_title">Знайти місце</string>
   <string name="search_results_title">Результати пошуку</string>
   <string name="search_online">Шукати онлайн</string>
   <string name="find_message">Введіть рядок пошуку</string>
@@ -366,9 +367,14 @@
   <string name="direction">Напрямок</string>
   <string name="file_size">Розмір</string>
   <string name="file_size_kB">%1$d кБ</string>
+  <string name="positioning_precision">Точність позиціонування (м)</string>
+  <string name="dilution_of_precision">Зниження точності</string>
   <!--further image stuff-->
+  <string name="storage_wikimedia_commons">Wikimedia Commons</string>
   <string name="storage_panoramax">Panoramax</string>
   <string name="storage_mapillary">Mapillary</string>
+  <string name="toast_link_added">%1$s Посилання додано.</string>
+  <string name="toast_exactly_one_element">Щоб додати тег зображення, потрібно вибрати саме один елемент!</string>
   <!--Too much data dialog-->
   <string name="too_much_data_title">Завантажено забагато даних!</string>
   <string name="too_much_data_message">У вас завантажено %1$d точок, що перевищує встановлені обмеження. Це може спричинити сповільнення в роботі, а також, якщо ви додасте більше даних, до проблем з їх збереженням.</string>
@@ -498,7 +504,18 @@
   <string name="create_osm_object_search">Створити об\'єкт OSM з результатів пошуку заготовок</string>
   <string name="waypoint_link">Посилання</string>
   <!--GPX track segment dialog-->
+  <string name="track_segment_title">Сегмент GPS треку</string>
+  <string name="gpx_track">GPS трек</string>
+  <string name="gpx_track_segment_start">Індекс початку сегмента</string>
+  <string name="gpx_track_segment_end">Індекс кінця сегмента</string>
+  <string name="track_segment_description">Сегмент GPS треку</string>
+  <string name="create_osm_ways">Створити лінію(ї) в OSM…</string>
   <!--Simplification dialog-->
+  <string name="jitter_simplification_title">Налаштування фільтрів та спрощення</string>
+  <string name="simplification_title">Налаштування спрощення</string>
+  <string name="jitter_filter">Фільтр тремтіння</string>
+  <string name="simplify">Спростити</string>
+  <string name="tolerance">Допуск (у метрах)</string>
   <!--Custom imagery dialogs-->
   <string name="custom_layer_title">Власний фон</string>
   <string name="oam_layer_title">Фон OAM</string>
@@ -598,6 +615,7 @@
   <string name="photo_viewer_label">Дивитись фото</string>
   <string name="mapillary_viewer_label">Mapillary Viewer</string>
   <string name="photo_viewer_upload">Завантажити…</string>
+  <string name="photo_viewer_add_link">Додати посилання на елемент</string>
   <!--API info dialog-->
   <string name="api_info_bounds">Межі завантаження</string>
   <string name="api_info_latest_date">Остання врахована дата</string>
@@ -750,6 +768,7 @@
   <string name="toast_photo_indexing_started">Розпочато пошук геоприв\'язаних світлин</string>
   <string name="toast_photo_indexing_finished">Закінчено пошук геоприв\'язаних світлин</string>
   <string name="toast_photo_failed">Не вдалося сфотографувати. У камери ввімкнуто геолокацію?</string>
+  <string name="toast_photo_missing_exif_geolocation">У зображенні відсутні дані EXIF або інформація про географічне розташування!</string>
   <string name="toast_download_failed">Збій завантаження, код помилки %1$d, повідомлення %2$s</string>
   <string name="toast_note_reopened">Нотатку перевідкрито</string>
   <string name="toast_untrusted_certificate">Ненадійний сертифікат\n%1$s</string>
@@ -932,6 +951,7 @@
   <string name="toast_panoramax_image_not_in_sequence_error">Ідентифікатор %1$s зображення не знайдено в послідовності</string>
   <string name="toast_panoramax_sequence_exception">Не вдалося отримати послідовність panoramax\n%1$s</string>
   <string name="toast_panoramax_instance_list_error">Не вдалося отримати список екземплярів Panoramax\n%1$s</string>
+  <string name="toast_unable_to_load_image">Не вдалося завантажити зображення\n%1$s</string>
   <string name="toast_authorisation_successful">Авторизація успішно завершена!</string>
   <string name="toast_authorisation_failed">Помилка авторизації\n%1$s</string>
   <string name="toast_way_self_intersects">Лінія перетинається сама із собою</string>
@@ -1116,6 +1136,7 @@
   <string name="menu_edit">Редагувати…</string>
   <string name="menu_add">Новий</string>
   <string name="menu_config">Налаштування</string>
+  <string name="menu_find">Знайти місце...</string>
   <string name="menu_help">Довідка</string>
   <string name="menu_view">Переглянути…</string>
   <string name="menu_erase">Вилучити точку</string>
@@ -1123,6 +1144,7 @@
   <string name="menu_split">Розділити</string>
   <string name="menu_remove_node_from_way">Видалити точку з лінії</string>
   <string name="menu_start_end_way">Початок/Кінець лінії</string>
+  <string name="menu_simplify_way">Спростити лінію…</string>
   <string name="menu_download_along_way">Завантажити вздовж лінії...</string>
   <string name="menu_extract">Відокремити точку</string>
   <string name="menu_append">Додати</string>
@@ -1408,6 +1430,8 @@
   <string name="config_enableOpenStreetBugs_summary">Відображати, редагувати та створювати нотатки, помилки та завдання.</string>
   <string name="config_enablePhotoLayer_title">Увімкнути шар з фото</string>
   <string name="config_enablePhotoLayer_summary">Показувати геоприв\'язані світлини.</string>
+  <string name="config_highlightChanges_title">Виділити зміни</string>
+  <string name="config_highlightChanges_summary">Виділити нові та змінені елементи OSM.</string>
   <string name="config_enableKeepScreenOn_title">Не гасити екран</string>
   <string name="config_enableKeepScreenOn_summary">Не вимикати екран для збереження енергії.</string>
   <string name="config_largeDragArea_title">Велика ділянка навколо точок</string>
@@ -1683,6 +1707,9 @@
   <string name="pref_enable_acra">Повідомлення про збій програми</string>
   <string name="pref_acra_enabled">Звітування про помилки включене</string>
   <string name="pref_acra_disabled">Звітування про помилки відключене</string>
+  <string name="pref_acra_save_locally">Додатково зберігайте звіти локально</string>
+  <string name="pref_acra_save_locally_disabled">Вимкнено</string>
+  <string name="pref_acra_save_locally_enabled">Увімкнено</string>
   <string name="config_showStats_title">Показати статистику</string>
   <string name="config_showStats_summary">Відображати статистику даних і FPS в нижньому лівому куті.</string>
   <!--Experimental-->
@@ -1766,6 +1793,8 @@
   <string name="wikimedia_meta_author">Автор</string>
   <string name="wikimedia_meta_licence">Ліцензія</string>
   <string name="wikimedia_meta_category">Категорія</string>
+  <string name="image_upload_add_link_title">Додати посилання</string>
+  <string name="image_upload_add_link_message">Додайте відповідний тег для прив’язки цього зображення до вибраного елемента OSM (якщо такий є).</string>
   <!--common terms-->
   <string name="add">Додати</string>
   <string name="edit">Редагувати</string>

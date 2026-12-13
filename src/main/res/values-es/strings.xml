@@ -313,6 +313,7 @@
   <string name="tag_editor_name_suggestion">Sugerencia de nombre</string>
   <string name="tag_editor_name_suggestion_overwrite_message">Esta sugerencia puede reemplazar algunos valores de etiqueta por otros más populares.</string>
   <!--Search/Find place dialog-->
+  <string name="find_place_title">Buscar lugar</string>
   <string name="search_results_title">Resultados de la búsqueda</string>
   <string name="search_online">Buscar en línea</string>
   <string name="find_message">Ingresa la cadena de búsqueda</string>
@@ -377,9 +378,14 @@
   <string name="direction">Dirección</string>
   <string name="file_size">Tamaño</string>
   <string name="file_size_kB">%1$d kB</string>
+  <string name="positioning_precision">Precisión de posicionamiento (m)</string>
+  <string name="dilution_of_precision">Dilución de la precisión</string>
   <!--further image stuff-->
+  <string name="storage_wikimedia_commons">Wikimedia Commons</string>
   <string name="storage_panoramax">Panoramax</string>
   <string name="storage_mapillary">Mapillary</string>
+  <string name="toast_link_added">Se agregó el enlace %1$s.</string>
+  <string name="toast_exactly_one_element">Debe seleccionarse exactamente un elemento para agregar una etiqueta de imagen.</string>
   <!--Too much data dialog-->
   <string name="too_much_data_title">¡Demasiados datos cargados!</string>
   <string name="too_much_data_message">Tienes %1$d nodos cargados y has superado el límite configurado. Esto provocará una ralentización y, si agregas más datos, posibles problemas al guardar el estado.</string>
@@ -507,7 +513,19 @@
   <string name="create_osm_object_search">Crear objeto OSM desde la búsqueda de presets</string>
   <string name="waypoint_link">Enlace</string>
   <!--GPX track segment dialog-->
+  <string name="track_segment_title">Segmento de traza GPX</string>
+  <string name="gpx_track">Traza GPX</string>
+  <string name="gpx_track_segment_start">Índice de inicio del segmento</string>
+  <string name="gpx_track_segment_end">Índice de fin del segmento</string>
+  <string name="gpx_layer_object">%1$s en %2$s</string>
+  <string name="track_segment_description">Segmento de traza GPX</string>
+  <string name="create_osm_ways">Crear vía(s) de OSM…</string>
   <!--Simplification dialog-->
+  <string name="jitter_simplification_title">Configuración de filtros y simplificación</string>
+  <string name="simplification_title">Configuración de simplificación</string>
+  <string name="jitter_filter">Filtro de fluctuación</string>
+  <string name="simplify">Simplificar</string>
+  <string name="tolerance">Tolerancia (en metros)</string>
   <!--Custom imagery dialogs-->
   <string name="custom_layer_title">Imágenes personalizadas</string>
   <string name="oam_layer_title">Imágenes OAM</string>
@@ -607,6 +625,7 @@
   <string name="photo_viewer_label">Visor de fotos</string>
   <string name="mapillary_viewer_label">Visor de Mapillary</string>
   <string name="photo_viewer_upload">Subir…</string>
+  <string name="photo_viewer_add_link">Agregar enlace al elemento</string>
   <!--API info dialog-->
   <string name="api_info_bounds">Cuadro delimitador</string>
   <string name="api_info_latest_date">Última fecha incluida</string>
@@ -757,6 +776,7 @@
   <string name="toast_photo_indexing_started">Se inició el escaneo de fotos georreferenciadas</string>
   <string name="toast_photo_indexing_finished">Se finalizó el escaneo de fotos georreferenciadas</string>
   <string name="toast_photo_failed">Error al tomar una fotografía. ¿Tienes la geolocalización activada en la aplicación de la cámara?</string>
+  <string name="toast_photo_missing_exif_geolocation">La imagen no contiene datos EXIF o no tiene información de geolocalización</string>
   <string name="toast_download_failed">Error en la descarga con código de error %1$d, mensaje %2$s</string>
   <string name="toast_note_reopened">Nota reabierta</string>
   <string name="toast_untrusted_certificate">Certificado no confiable\n%1$s</string>
@@ -938,6 +958,7 @@
   <string name="toast_panoramax_image_not_in_sequence_error">La imagen con ID %1$s no se encontró en la secuencia</string>
   <string name="toast_panoramax_sequence_exception">No se puede recuperar la secuencia de panoramax\n%1$s</string>
   <string name="toast_panoramax_instance_list_error">No se pudo recuperar la lista de instancias de Panoramax\n%1$s</string>
+  <string name="toast_unable_to_load_image">No se pudo cargar la imagen\n%1$s</string>
   <string name="toast_authorisation_successful">¡Autorización exitosa!</string>
   <string name="toast_authorisation_failed">Error de autorización\n%1$s</string>
   <string name="toast_way_self_intersects">La vía se cruza consigo misma</string>
@@ -1121,6 +1142,7 @@
   <string name="menu_edit">Editar…</string>
   <string name="menu_add">Nuevo</string>
   <string name="menu_config">Preferencias</string>
+  <string name="menu_find">Buscar lugar…</string>
   <string name="menu_help">Ayuda</string>
   <string name="menu_view">Ver…</string>
   <string name="menu_erase">Borrar nodo</string>
@@ -1128,6 +1150,7 @@
   <string name="menu_split">Dividir</string>
   <string name="menu_remove_node_from_way">Eliminar nodo de la vía</string>
   <string name="menu_start_end_way">Inicio/Fin de la vía</string>
+  <string name="menu_simplify_way">Simplificar vía…</string>
   <string name="menu_download_along_way">Descargar a lo largo de una vía…</string>
   <string name="menu_extract">Extraer nodo</string>
   <string name="menu_append">Añadir</string>
@@ -1699,7 +1722,9 @@
   <string name="pref_enable_acra">Informar de fallos de la aplicación</string>
   <string name="pref_acra_enabled">Informes de fallos activados</string>
   <string name="pref_acra_disabled">Informes de fallos desactivados</string>
+  <string name="pref_acra_save_locally">Guardar también los informes localmente</string>
   <string name="pref_acra_save_locally_disabled">Deshabilitado</string>
+  <string name="pref_acra_save_locally_enabled">Activado</string>
   <string name="config_showStats_title">Mostrar estadísticas</string>
   <string name="config_showStats_summary">Muestra estadísticas de datos y FPS en la esquina inferior izquierda.</string>
   <!--Experimental-->
@@ -1783,6 +1808,8 @@
   <string name="wikimedia_meta_author">Autor</string>
   <string name="wikimedia_meta_licence">Licencia</string>
   <string name="wikimedia_meta_category">Categoría</string>
+  <string name="image_upload_add_link_title">Agregar enlace</string>
+  <string name="image_upload_add_link_message">Agrega una etiqueta adecuada para vincular esta imagen al elemento de OSM seleccionado, si corresponde.</string>
   <!--common terms-->
   <string name="add">Añadir</string>
   <string name="edit">Editar</string>

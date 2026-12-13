@@ -306,6 +306,7 @@
   <string name="tag_editor_name_suggestion">建議名稱</string>
   <string name="tag_editor_name_suggestion_overwrite_message">這個建議可以用比較流行的值替換一些標籤值。</string>
   <!--Search/Find place dialog-->
+  <string name="find_place_title">搜尋地方</string>
   <string name="search_results_title">搜尋結果</string>
   <string name="search_online">線上搜尋</string>
   <string name="find_message">輸入搜尋字串</string>
@@ -370,9 +371,14 @@
   <string name="direction">方向</string>
   <string name="file_size">大小</string>
   <string name="file_size_kB">%1$d kB</string>
+  <string name="positioning_precision">定位精確度 (公尺)</string>
+  <string name="dilution_of_precision">精確度衰減</string>
   <!--further image stuff-->
+  <string name="storage_wikimedia_commons">維基共享資源</string>
   <string name="storage_panoramax">Panoramax</string>
   <string name="storage_mapillary">Mapillary</string>
+  <string name="toast_link_added">已經新增%1$s連結</string>
+  <string name="toast_exactly_one_element">需要選取一個元素才能加圖片標籤！</string>
   <!--Too much data dialog-->
   <string name="too_much_data_title">載入太多資料了！</string>
   <string name="too_much_data_message">你載入 %1$d個節點而且已經超過設定限制，這會導致執行速度變慢，而且如果載入更多資料，有可能造成儲存時的可能問題。</string>
@@ -496,7 +502,19 @@
   <string name="create_osm_object_search">從預置搜尋建立 OSM物件</string>
   <string name="waypoint_link">連結</string>
   <!--GPX track segment dialog-->
+  <string name="track_segment_title">GPX 軌跡片段</string>
+  <string name="gpx_track">GPX 軌跡</string>
+  <string name="gpx_track_segment_start">片段開始索引</string>
+  <string name="gpx_track_segment_end">片段結束索引</string>
+  <string name="gpx_layer_object">%1$s在%2$s</string>
+  <string name="track_segment_description">GPX 軌跡片段</string>
+  <string name="create_osm_ways">新增 OSM 路徑…</string>
   <!--Simplification dialog-->
+  <string name="jitter_simplification_title">篩選與簡化設定</string>
+  <string name="simplification_title">簡化設定</string>
+  <string name="jitter_filter">抖動篩選</string>
+  <string name="simplify">簡化</string>
+  <string name="tolerance">容許值 (公尺尺度)</string>
   <!--Custom imagery dialogs-->
   <string name="custom_layer_title">客製化影像</string>
   <string name="oam_layer_title">OAM 影像</string>
@@ -596,6 +614,7 @@
   <string name="photo_viewer_label">照片觀看器</string>
   <string name="mapillary_viewer_label">Mapillary 觀看器</string>
   <string name="photo_viewer_upload">上傳中…</string>
+  <string name="photo_viewer_add_link">新增連結到元素</string>
   <!--API info dialog-->
   <string name="api_info_bounds">邊界框</string>
   <string name="api_info_latest_date">最後包括的日期</string>
@@ -740,6 +759,7 @@
   <string name="toast_photo_indexing_started">開始掃描地理參考圖片</string>
   <string name="toast_photo_indexing_finished">掃描地理參考圖片完成</string>
   <string name="toast_photo_failed">照相時失數，你有在使用相機 app 時啟動地理位置嗎？</string>
+  <string name="toast_photo_missing_exif_geolocation">影像沒有 EXIF 資料或是沒有地理位置資訊！</string>
   <string name="toast_download_failed">下載失敗，錯誤代碼是 %1$d，訊息為 %2$s</string>
   <string name="toast_note_reopened">已重新開放的註解</string>
   <string name="toast_untrusted_certificate">無法信任的憑證\n%1$s</string>
@@ -919,6 +939,7 @@
   <string name="toast_panoramax_image_not_in_sequence_error">無法在序列當中找到影像編號%1$s</string>
   <string name="toast_panoramax_sequence_exception">無法取得 panoramax 序列\n%1$s</string>
   <string name="toast_panoramax_instance_list_error">無法取得 panoramax 站臺清單\n%1$s</string>
+  <string name="toast_unable_to_load_image">無法載入影像\n%1$s</string>
   <string name="toast_authorisation_successful">認證成功</string>
   <string name="toast_authorisation_failed">認證失數\n%1$s</string>
   <string name="toast_way_self_intersects">路徑自我交叉</string>
@@ -1101,6 +1122,7 @@
   <string name="menu_edit">編輯…</string>
   <string name="menu_add">新的</string>
   <string name="menu_config">參數選項</string>
+  <string name="menu_find">尋找位置…</string>
   <string name="menu_help">幫助</string>
   <string name="menu_view">檢視…</string>
   <string name="menu_erase">抹除節點</string>
@@ -1108,6 +1130,7 @@
   <string name="menu_split">拆分</string>
   <string name="menu_remove_node_from_way">移除路徑的節點</string>
   <string name="menu_start_end_way">路徑開始/結束</string>
+  <string name="menu_simplify_way">減化路徑...</string>
   <string name="menu_download_along_way">沿著路徑下載…</string>
   <string name="menu_extract">抽出節點</string>
   <string name="menu_append">追加</string>
@@ -1393,6 +1416,8 @@
   <string name="config_enableOpenStreetBugs_summary">顯示、編輯與建立節點、錯誤和任務。</string>
   <string name="config_enablePhotoLayer_title">啟用圖片圖層</string>
   <string name="config_enablePhotoLayer_summary">顯示地理參考圖片。</string>
+  <string name="config_highlightChanges_title">突顯變更</string>
+  <string name="config_highlightChanges_summary">突顯新增與變動的 OSM 元素。</string>
   <string name="config_enableKeepScreenOn_title">保持螢幕開啟</string>
   <string name="config_enableKeepScreenOn_summary">不要為了省電而關閉螢幕。</string>
   <string name="config_largeDragArea_title">大的節點拖曳區域</string>
@@ -1677,6 +1702,9 @@
   <string name="pref_enable_acra">回報 app 當機</string>
   <string name="pref_acra_enabled">啟用當機報告</string>
   <string name="pref_acra_disabled">關閉當機報告</string>
+  <string name="pref_acra_save_locally">自動在本地儲存報告</string>
+  <string name="pref_acra_save_locally_disabled">停用</string>
+  <string name="pref_acra_save_locally_enabled">啟用</string>
   <string name="config_showStats_title">顯示統計</string>
   <string name="config_showStats_summary">在左下角顯示資料的統計和 FPS。</string>
   <!--Experimental-->
@@ -1760,6 +1788,8 @@
   <string name="wikimedia_meta_author">作者</string>
   <string name="wikimedia_meta_licence">授權條款</string>
   <string name="wikimedia_meta_category">分類</string>
+  <string name="image_upload_add_link_title">新增連結</string>
+  <string name="image_upload_add_link_message">(如果有)為選取的 OSM 元素新增適當的標籤來連結到這張圖片。</string>
   <!--common terms-->
   <string name="add">增加</string>
   <string name="edit">編輯</string>

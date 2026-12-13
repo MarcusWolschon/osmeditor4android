@@ -1419,6 +1419,8 @@
   <string name="config_enableOpenStreetBugs_summary">Notizen, Fehler und Aufgaben erstellen, ändern und anzeigen</string>
   <string name="config_enablePhotoLayer_title">Foto-Ebene einschalten</string>
   <string name="config_enablePhotoLayer_summary">Georeferenzierte Fotos anzeigen</string>
+  <string name="config_highlightChanges_title">Änderungen hervorheben</string>
+  <string name="config_highlightChanges_summary">Neue und geänderte OSM Elemente hervorheben.</string>
   <string name="config_enableKeepScreenOn_title">Bildschirm nicht abschalten</string>
   <string name="config_enableKeepScreenOn_summary">Den Bildschirm nicht abschalten, um Energie zu sparen</string>
   <string name="config_largeDragArea_title">Große Knoten-Verschiebefläche</string>
