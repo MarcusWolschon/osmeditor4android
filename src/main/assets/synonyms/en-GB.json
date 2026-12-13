@@ -1068,6 +1068,7 @@
 "amenity/fast_food/fish_and_chips":[
 "lunch",
 "dining",
+"fish and chips",
 "dinner",
 "french fries",
 "café",
@@ -4558,7 +4559,8 @@
 "bicycle path",
 "cycling path",
 "Cycle Path",
-"bike path"
+"bike path",
+"bikeway"
 ],
 "highway/cycleway/bicycle_foot":[
 "bicycle and foot path",
@@ -10344,16 +10346,17 @@
 "shop/shoes":[
 "footwear",
 "shoe store",
-"cleats",
 "oxfords",
 "slippers",
 "sneakers",
-"clogs",
 "heels",
-"boots",
 "Shoe Shop",
 "sandals",
-"loafers"
+"shoes",
+"loafers",
+"cleats",
+"clogs",
+"boots"
 ],
 "shop/spices":[
 "Spice Shop",
@@ -11435,6 +11438,16 @@
 "train station",
 "station",
 "terminal",
+"track",
+"public transportation",
+"train",
+"transportation"
+],
+"railway/stop":[
+"Train Stopping Location",
+"public transit",
+"transit",
+"rail",
 "track",
 "public transportation",
 "train",

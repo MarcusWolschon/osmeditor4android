@@ -3722,6 +3722,9 @@
 "railway/station":[
 "Togstasjon"
 ],
+"railway/stop":[
+"Stoppested for tog"
+],
 "office/travel_agent":[
 "Reisebyrå"
 ],

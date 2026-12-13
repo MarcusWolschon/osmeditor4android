@@ -12112,6 +12112,17 @@
 "elétrica",
 "distribuição"
 ],
+"power/terminal":[
+"baixa-tensão",
+"alta-tensão",
+"edifício",
+"tensão",
+"electric",
+"serviço",
+"eletricidade",
+"potência",
+"Terminal Elétrico"
+],
 "power/tower":[
 "high-voltage tower",
 "distribuição de electricidade",
@@ -16494,6 +16505,17 @@
 "estação",
 "gare",
 "estação de comboios"
+],
+"railway/stop":[
+"Local de paragem de comboio",
+"trem",
+"caminhos de ferro",
+"carris",
+"comboio",
+"transportes públicos",
+"transporte",
+"caminhos-de-ferro",
+"ferrovia"
 ],
 "office/travel_agent":[
 "Agência de viagens",

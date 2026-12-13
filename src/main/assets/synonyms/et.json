@@ -676,7 +676,13 @@
 "Jäätisekohvik"
 ],
 "amenity/fast_food/indian":[
-"India kiirtoit"
+"India kiirtoit",
+"karri",
+"tikka",
+"puri",
+"samosa",
+"lassi",
+"paneer"
 ],
 "amenity/fast_food/juice":[
 "Mahlabaar"
@@ -1899,6 +1905,8 @@
 "Määratlemata tõke"
 ],
 "boundary/hazard":[
+"ohuala",
+"keeluala",
 "Ohtlik ala",
 "ohtlik piirkond"
 ],
@@ -3918,7 +3926,12 @@
 "Aed"
 ],
 "leisure/garden/botanical":[
-"Botaanikaaed"
+"Botaanikaaed",
+"oranžerii",
+"kasvuhoone",
+"triiphoone",
+"palmimaja",
+"rosaarium"
 ],
 "leisure/garden/community":[
 "linnaaed",
@@ -6054,7 +6067,11 @@
 "Raudteeplatvormi serv"
 ],
 "railway/preserved":[
-"Ajalooline sälinud raudtee"
+"vanaaegne raudtee",
+"turistirong",
+"Ajalooline sälinud raudtee",
+"rong turistidele",
+"pärandrong"
 ],
 "railway/rail":[
 "Raudtee",
@@ -7885,6 +7902,10 @@
 "Raudteejaam",
 "vaksal",
 "rdtj"
+],
+"railway/stop":[
+"rongiveduri peatuskoht",
+"Veduri peatuspunkt"
 ],
 "office/travel_agent":[
 "reisiagentuur",

@@ -268,6 +268,25 @@
 "parking garage entrace/exit",
 "carpark entrance"
 ],
+"amenity/parking_surface":[
+"car lot",
+"rv parking",
+"vehicle parking",
+"automobile parking",
+"at-grade parking",
+"Surface Car Park",
+"car park",
+"surface carpark",
+"truck parking",
+"car parking",
+"parking lot",
+"open air parking",
+"surface parking lot",
+"carpark",
+"surface lot",
+"ground level parking",
+"surface parking"
+],
 "amenity/payment_centre":[
 "bill pay",
 "Payment Centre",

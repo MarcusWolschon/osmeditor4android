@@ -457,7 +457,13 @@
 "Nabíjacia stanica pre elektrovozidlá",
 "nabijacka",
 "nabijacia stanica",
-"elektromobil"
+"nabijacia lokalita",
+"nabíjacia lokalita"
+],
+"amenity/charging_station/charging_station_bicycle":[
+"Nabíjacia stanica pre elektrobicykle",
+"nabijacia stanica pre elektrobicyklenabíjačka pre elektrobicykle",
+"nabijacka pre elektrobicykle"
 ],
 "amenity/cinema":[
 "veľké plátno",
@@ -605,6 +611,10 @@
 "stomatologia",
 "Zubár",
 "zubar"
+],
+"amenity/device_charging_station":[
+"nabijacka mobilnych zariadeni",
+"Nabíjačka mobilných zariadení"
 ],
 "amenity/dive_centre":[
 "šnorchlovanie",
@@ -1782,10 +1792,10 @@
 "Knižnica hier/hračiek"
 ],
 "amenity/trolley_bay":[
+"Stanoviště s vozíkmi na nákup / batožinu",
 "voziky",
 "stanoviste",
 "vozíky",
-"Stanoviště s nákupnými vozíkmi",
 "nákupné vozíky",
 "nakupne voziky"
 ],
@@ -3842,7 +3852,10 @@
 "pripojovací pruh"
 ],
 "highway/passing_place":[
-"Miesto k vyhnutiu sa"
+"Miesto na vyhýbanie",
+"vyhybanie",
+"vyhýbanie",
+"vyhnutie"
 ],
 "highway/path":[
 "cestička",
@@ -5458,8 +5471,7 @@
 "nabíjačka",
 "nabijacka",
 "Nabíjací bod pre elektrovozidlá",
-"nabíjaci bod",
-"elektromobil"
+"nabíjaci bod"
 ],
 "man_made/chimney":[
 "Komín"
@@ -5959,8 +5971,22 @@
 "man_made/yes":[
 "Objekt vytvorený človekom (nešpecifikovaný typ)"
 ],
+"marker":[
+"infrastruktura",
+"znacka infrastruktury",
+"infraštruktúra",
+"oznacnik",
+"Značka infraštruktúry",
+"označník"
+],
 "marker/utility":[
+"technicka infrastruktura",
+"znacka technickej infrastruktury",
+"technická infraštruktúra",
 "Značka technickej infraštruktúry"
+],
+"marker/utility/power":[
+"Značka elektrickej infraštruktúry"
 ],
 "natural":[
 "Prírodný objekt"
@@ -6282,7 +6308,9 @@
 "Marš"
 ],
 "natural/wetland/reedbed":[
-"Trstina"
+"Trstina",
+"tŕstie",
+"trstie"
 ],
 "natural/wetland/saltmarsh":[
 "Slanisko"
@@ -8972,7 +9000,12 @@
 "Mapa"
 ],
 "tourism/information/route_marker":[
-"Malý turistický smerovník"
+"smerovník",
+"maly turisticky smerovnik",
+"smerovnik",
+"Malý turistický smerovník",
+"malý smerovnik",
+"maly smerovnik"
 ],
 "tourism/information/terminal":[
 "Informačný terminál"
@@ -9538,6 +9571,9 @@
 "železnica",
 "Železničná stanica"
 ],
+"railway/stop":[
+"Miesto zastavenia vlaku"
+],
 "office/travel_agent":[
 "Cestovná agentúra",
 "cestovna kancelaria",
@@ -9881,6 +9917,11 @@
 "noha",
 "kotnik",
 "Podiater"
+],
+"amenity/charging_station/charging_station_bicycle_designated":[
+"Nabíjacia stanica pre elektrobicykle",
+"nabijacia stanica pre elektrobicyklenabíjačka pre elektrobicykle",
+"nabijacka pre elektrobicykle"
 ],
 "aerialway/station":[
 "lanovková stanica",

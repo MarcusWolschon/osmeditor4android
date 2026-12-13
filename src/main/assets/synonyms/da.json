@@ -1850,13 +1850,15 @@
 ],
 "barrier/gate":[
 "låge",
+"klaplåge",
 "Led/låge",
 "port",
 "indgang",
 "havelåge",
 "led",
 "udgang",
-"åbning"
+"åbning",
+"faldlåge"
 ],
 "barrier/guard_rail":[
 "Rækværk"
@@ -1923,12 +1925,17 @@
 "valmet"
 ],
 "barrier/kissing_gate":[
-"fold",
+"sluselåge",
 "låge",
-"dyrefold",
-"dyrefoldsport",
-"Dyrefoldslåge",
-"dyr"
+"klaplåge",
+"port",
+"hegnslåge",
+"marklåge",
+"led",
+"Sluselåge",
+"dyrefoldslåge",
+"faldlåge",
+"kissing gate"
 ],
 "barrier/lift_gate":[
 "svingbom",
@@ -1994,10 +2001,13 @@
 "barrier/wicket_gate":[
 "låge",
 "klaplåge",
+"hegnslåge",
 "port",
 "Portlåge",
+"led",
 "portled",
-"portlåge"
+"portlåge",
+"faldlåge"
 ],
 "barrier/yes":[
 "Barriere (uspecificeret type)"
@@ -2847,6 +2857,12 @@
 "sandbunker",
 "Sandbunker"
 ],
+"golf/cartpath":[
+"Sti til golfbiler",
+"sti til golfbiler",
+"golfbilsti",
+"golfvognsti"
+],
 "golf/clubhouse":[
 "Golfklubhus"
 ],
@@ -3020,20 +3036,22 @@
 "Uformel krydsning"
 ],
 "highway/crossing/traffic_signals":[
+"lyssignal",
 "kryds med trafiklys",
 "lyskurv",
+"overgang med lyssignal",
 "gadekryds",
 "lyskryds",
 "vejkryds",
-"Kryds med trafiklys"
+"Overgang med lyssignal"
 ],
 "highway/crossing/uncontrolled":[
+"afmærket overgang",
 "gående",
-"Markeret fodgængerovergang",
+"Afmærket overgang",
 "felt",
 "fodgængerfelt",
 "fodgængeroverfelt",
-"markeret",
 "fodgængerovergang",
 "fodgænger",
 "overgang",
@@ -3045,18 +3063,18 @@
 "mærket"
 ],
 "highway/crossing/unmarked":[
-"umarkeret",
 "umærket",
 "gående",
 "felt",
-"Umarkeret fodgængerovergang",
 "fodgængerfelt",
 "fodgængeroverfelt",
 "fodgængerovergang",
 "fodgænger",
 "overgang",
 "spadserende",
+"Uafmærket overgang",
 "spadsere",
+"uafmærket overgang",
 "gå"
 ],
 "highway/cycleway":[
@@ -3114,15 +3132,15 @@
 "cykelovergang",
 "umarkeret",
 "umærket",
+"Uafmærket cykelovergang",
 "passage",
+"uafmærket cykelkryds",
 "felt",
 "cyklist",
 "cykelkryds",
 "overgang",
 "cykel",
-"cykelfelt",
-"Umarkeret cykelkryds",
-"umarkeret cykelkryds"
+"cykelfelt"
 ],
 "highway/cyclist_waiting_aid":[
 "fodstøtte til cyklister",
@@ -3184,8 +3202,9 @@
 ],
 "highway/footway/crossing/uncontrolled":[
 "gående",
-"Markeret fodgængerovergang",
+"Afmærket overgang",
 "felt",
+"afmærket",
 "fodgængerfelt",
 "markeret overgang",
 "fodgængeroverfelt",
@@ -3201,17 +3220,17 @@
 "mærket"
 ],
 "highway/footway/crossing/unmarked":[
-"umarkeret",
 "umærket",
 "gående",
 "felt",
-"Umarkeret fodgængerovergang",
 "fodgængerfelt",
 "fodgængeroverfelt",
 "fodgængerovergang",
+"Uafmærket fodgængerovergang",
 "fodgænger",
 "overgang",
 "spadserende",
+"uafmærket fodgængerovergang",
 "spadsere",
 "gå"
 ],
@@ -3298,7 +3317,7 @@
 "Markeret cykel- og fodgængerovergang"
 ],
 "highway/path/crossing/unmarked":[
-"Umarkeret cykel- og fodgængerovergang"
+"Uafmærket cykel- og fodgængerovergang"
 ],
 "highway/path/informal":[
 "vandresti",
@@ -4072,7 +4091,8 @@
 "Ridecenter",
 "ridning",
 "rideskole",
-"hest"
+"hest",
+"ridecenter"
 ],
 "leisure/hot_tub":[
 "spabad",
@@ -4230,9 +4250,12 @@
 "Cricketbane"
 ],
 "leisure/pitch/equestrian":[
-"Ridning / Rodeo-arena",
+"Ridebane / Rodeo-arena",
+"dressurbane",
+"volte",
 "ridebane",
-"ridning"
+"ridning",
+"rodeo"
 ],
 "leisure/pitch/futsal":[
 "Futsal-bane"
@@ -6838,7 +6861,9 @@
 ],
 "shop/music":[
 "Musikbutik",
+"vinylplader",
 "musikbutik",
+"pladebutik",
 "musikforretning"
 ],
 "shop/musical_instrument":[
@@ -7405,6 +7430,9 @@
 "Safaripark"
 ],
 "tourism/zoo/wildlife":[
+"dyrehave",
+"dyrepark",
+"zoo",
 "Dyrepark"
 ],
 "traffic_calming":[
@@ -7889,6 +7917,11 @@
 "hovedbanegård",
 "jernbanestation"
 ],
+"railway/stop":[
+"togstop",
+"togstoppested",
+"Togstoppested"
+],
 "office/travel_agent":[
 "rejseagent",
 "rejsebureau",
@@ -7999,8 +8032,9 @@
 ],
 "highway/footway/crossing/marked":[
 "gående",
-"Markeret fodgængerovergang",
+"Afmærket overgang",
 "felt",
+"afmærket",
 "fodgængerfelt",
 "markeret overgang",
 "fodgængeroverfelt",
@@ -8017,8 +8051,9 @@
 ],
 "highway/footway/crossing/zebra":[
 "gående",
-"Markeret fodgængerovergang",
+"Afmærket overgang",
 "felt",
+"afmærket",
 "fodgængerfelt",
 "markeret overgang",
 "fodgængeroverfelt",
@@ -8047,12 +8082,12 @@
 "mærket"
 ],
 "highway/crossing/marked":[
+"afmærket overgang",
 "gående",
-"Markeret fodgængerovergang",
+"Afmærket overgang",
 "felt",
 "fodgængerfelt",
 "fodgængeroverfelt",
-"markeret",
 "fodgængerovergang",
 "fodgænger",
 "overgang",
@@ -8064,12 +8099,12 @@
 "mærket"
 ],
 "highway/crossing/zebra":[
+"afmærket overgang",
 "gående",
-"Markeret fodgængerovergang",
+"Afmærket overgang",
 "felt",
 "fodgængerfelt",
 "fodgængeroverfelt",
-"markeret",
 "fodgængerovergang",
 "fodgænger",
 "overgang",

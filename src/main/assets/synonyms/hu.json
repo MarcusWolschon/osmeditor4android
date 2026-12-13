@@ -377,6 +377,12 @@
 "töltőoszlop",
 "Elektromos töltőállomás"
 ],
+"amenity/charging_station/charging_station_bicycle":[
+"Elektromos kerékpár töltőállomás"
+],
+"amenity/childcare":[
+"Bölcsőde"
+],
 "amenity/cinema":[
 "mozgókép",
 "mozi",
@@ -521,6 +527,39 @@
 "Háziorvos",
 "orvosi alapellátás"
 ],
+"amenity/doctors/neurology":[
+"Neurológus"
+],
+"amenity/doctors/neurosurgery":[
+"Idegsebész"
+],
+"amenity/doctors/oncology":[
+"Onkológus"
+],
+"amenity/doctors/plastic_surgery":[
+"Plasztikai sebész"
+],
+"amenity/doctors/proctology":[
+"Vastagbél sebész"
+],
+"amenity/doctors/psychiatrist":[
+"Pszichiáter"
+],
+"amenity/doctors/radiology":[
+"Radiológus"
+],
+"amenity/doctors/rheumatology":[
+"Reumatológus"
+],
+"amenity/doctors/surgery":[
+"Általános sebész"
+],
+"amenity/doctors/trauma":[
+"Baleseti sebész"
+],
+"amenity/doctors/urology":[
+"Urológus"
+],
 "amenity/dog_toilet":[
 "Kutyavécé"
 ],
@@ -630,6 +669,9 @@
 "amenity/fast_food/ice_cream":[
 "Fagylaltozó"
 ],
+"amenity/fast_food/indian":[
+"Indiai büfé"
+],
 "amenity/fast_food/juice":[
 "Gyümölcslébüfé"
 ],
@@ -656,6 +698,12 @@
 ],
 "amenity/fast_food/sandwich":[
 "Szendvicsező"
+],
+"amenity/fast_food/sushi":[
+"Szusi büfé"
+],
+"amenity/fast_food/wings":[
+"Csirkeszárny büfé"
 ],
 "amenity/fire_station":[
 "tűzoltólaktanya",
@@ -746,6 +794,9 @@
 "Karaoke-bár",
 "dalolás",
 "éneklés"
+],
+"amenity/kitchen":[
+"Közösségi konyha"
 ],
 "amenity/kneipp_water_cure":[
 "Kneipp-kúra",
@@ -849,6 +900,9 @@
 "automata postaláda",
 "csomagfelvevő automata"
 ],
+"amenity/parking":[
+"Parkolás"
+],
 "amenity/parking/multi-storey":[
 "Parkolóház",
 "többszintes parkolóház"
@@ -888,6 +942,9 @@
 "mozgássérült",
 "rokkant",
 "rokiparkoló"
+],
+"amenity/parking_surface":[
+"Parkoló"
 ],
 "amenity/payment_centre":[
 "adó",
@@ -1350,6 +1407,9 @@
 "amenity/studio/video":[
 "Filmstúdió"
 ],
+"amenity/swingerclub":[
+"Swinger klub"
+],
 "amenity/taxi":[
 "taxibeálló",
 "droszt",
@@ -1427,6 +1487,9 @@
 ],
 "amenity/toy_library":[
 "Játékkölcsönző"
+],
+"amenity/traffic_park":[
+"KRESZ park"
 ],
 "amenity/vacuum_cleaner":[
 "hoover",
@@ -1506,6 +1569,9 @@
 "automata",
 "higiéniás eszközök"
 ],
+"amenity/vending_machine/flowers":[
+"Virágárusító automata"
+],
 "amenity/vending_machine/food":[
 "Ételárusító automata",
 "büféautomata",
@@ -1517,6 +1583,9 @@
 "cukorka",
 "snack",
 "Édességautomata"
+],
+"amenity/vending_machine/fuel":[
+"Üzemanyag automata"
 ],
 "amenity/vending_machine/ice_cream":[
 "Jégkrém automata"
@@ -1549,12 +1618,21 @@
 "bélyegautomata",
 "Postai árusító automata"
 ],
+"amenity/vending_machine/sweets":[
+"Cukorkaautomata"
+],
+"amenity/vending_machine/water":[
+"Ivóvíz automata"
+],
 "amenity/veterinary":[
 "állatorvosi rendelő",
 "lódoktor",
 "macskadoktor",
 "kutyadoktor",
 "Állatorvos"
+],
+"amenity/veterinary_pharmacy":[
+"Állatorvosi gyógyszertár"
 ],
 "amenity/waste/dog_excrement":[
 "kuka",
@@ -1854,6 +1932,9 @@
 "barrier/kissing_gate":[
 "ütközős csapóajtó",
 "Lengőkapu"
+],
+"barrier/lift_gate":[
+"Sorompó"
 ],
 "barrier/log":[
 "Kidőltfa-akadály"
@@ -2252,6 +2333,9 @@
 "urnafal",
 "kolumbárium"
 ],
+"climbing/route_bottom":[
+"Mászóútvonal kezdete"
+],
 "club":[
 "club",
 "Klub"
@@ -2521,6 +2605,9 @@
 "demolished/building":[
 "Nemrég lebontott épület"
 ],
+"disused/aeroway":[
+"Használaton kívüli légiforgalmi létesítmény"
+],
 "disused/amenity":[
 "Használaton kívüli létesítmény"
 ],
@@ -2529,6 +2616,36 @@
 ],
 "disused/shop":[
 "Használaton kívüli üzlet"
+],
+"education":[
+"Oktatási létesítmény"
+],
+"education/college":[
+"Főiskola területe"
+],
+"education/dancing_school":[
+"Tánciskola"
+],
+"education/driving_school":[
+"Autósiskola"
+],
+"education/kindergarten":[
+"Óvoda területe"
+],
+"education/language_school":[
+"Nyelviskola"
+],
+"education/music_school":[
+"Zeneiskola"
+],
+"education/school":[
+"Iskola területe"
+],
+"education/university":[
+"Egyetem területe"
+],
+"education/yes":[
+"Oktatási intézmény (meghatározatlan típus)"
 ],
 "embankment":[
 "Töltés"
@@ -2546,6 +2663,9 @@
 "emergency/defibrillator":[
 "Defibrillátor",
 "újraélesztés"
+],
+"emergency/disaster_response":[
+"Katasztrófaelhárítási állomás"
 ],
 "emergency/fire_alarm":[
 "Tűzriasztó"
@@ -2632,6 +2752,9 @@
 "entrance/main":[
 "főkapu",
 "Főbejárat"
+],
+"entrance/shop":[
+"Boltbejárat"
 ],
 "entrance/staircase":[
 "Lépcsőházbejárat"
@@ -2740,6 +2863,12 @@
 "Szülészet",
 "labor"
 ],
+"healthcare/blood_donation":[
+"Véradóközpont"
+],
+"healthcare/counselling":[
+"Egészségügyi tanácsadás"
+],
 "healthcare/dentist/orthodontics":[
 "Fogszabályozás"
 ],
@@ -2833,6 +2962,12 @@
 "highway/crossing":[
 "kereszteződés",
 "Gyalogosátkelő"
+],
+"highway/crossing/informal":[
+"Nem hivatalos gyalogosátkelő"
+],
+"highway/crossing/traffic_signals":[
+"Lámpás gyalogosátkelő"
 ],
 "highway/crossing/uncontrolled":[
 "Jelzett gyalogosátkelő"
@@ -2949,6 +3084,9 @@
 "út",
 "gyorsforgalmi út"
 ],
+"highway/motorway_junction":[
+"Autópálya lehajtó"
+],
 "highway/motorway_link":[
 "kijárat",
 "Autópálya fel- vagy lehajtó",
@@ -2973,6 +3111,15 @@
 ],
 "highway/path/crossing":[
 "Gyalogos- és kerékpáros-átkelő"
+],
+"highway/path/crossing/traffic_signals":[
+"Gyalogos- és kerékpáros-átkelő gyalogos lámpajelzéssel"
+],
+"highway/path/crossing/uncontrolled":[
+"Jelölt gyalogos- és kerékpáros-átkelő"
+],
+"highway/path/crossing/unmarked":[
+"Jelöletlen gyalogos- és kerékpáros-átkelő"
 ],
 "highway/path/informal":[
 "Nem hivatalos ösvény"
@@ -3148,8 +3295,14 @@
 "fordulóhely",
 "Megfordulóhurok"
 ],
+"highway/unclassified":[
+"Egyéb alsóbbrendű közút"
+],
 "historic":[
 "Történelmi hely"
+],
+"historic/aircraft":[
+"Történelmi légi jármű"
 ],
 "historic/archaeological_site":[
 "Régészeti lelőhely",
@@ -3203,6 +3356,9 @@
 ],
 "historic/memorial/stolperstein-EU":[
 "Botlatókő emléktábla"
+],
+"historic/millstone":[
+"Malomkő"
 ],
 "historic/monument":[
 "monumentális emlékmű",
@@ -3294,6 +3450,9 @@
 "haltenyésztés",
 "Akvakultúra"
 ],
+"landuse/aquaculture/fish":[
+"Halnevelde"
+],
 "landuse/brownfield":[
 "barna",
 "Barnamezős terület",
@@ -3325,6 +3484,9 @@
 "daru",
 "bontás"
 ],
+"landuse/education":[
+"Oktatási intézmény területe"
+],
 "landuse/farmland":[
 "búzaföld",
 "Mezőgazdasági terület",
@@ -3347,6 +3509,9 @@
 "landuse/forest":[
 "Erdő (telepített)"
 ],
+"landuse/garages":[
+"Garázsok területe"
+],
 "landuse/grass":[
 "Fű",
 "gyep"
@@ -3366,6 +3531,9 @@
 "gyár",
 "ipari park",
 "Ipari terület"
+],
+"landuse/industrial/depot":[
+"Járműtároló"
 ],
 "landuse/industrial/scrap_yard":[
 "Autóbontó",
@@ -3397,6 +3565,15 @@
 "legelő",
 "Rét",
 "mező"
+],
+"landuse/meadow_orchard/meadow":[
+"Kaszáló gyümölcsfákkal"
+],
+"landuse/meadow_orchard/orchard":[
+"Gyümölcsös egy kaszálón/legelőn"
+],
+"landuse/olive_grove":[
+"Olajfaültetvény"
 ],
 "landuse/orchard":[
 "ültetvény",
@@ -3597,6 +3774,9 @@
 ],
 "leisure/garden/kitchen":[
 "Konyhakert"
+],
+"leisure/garden/residential":[
+"Lakossági kert"
 ],
 "leisure/golf_course":[
 "Golfpálya"
@@ -3805,6 +3985,9 @@
 "meleg",
 "izzadás"
 ],
+"leisure/schoolyard":[
+"Iskolaudvar"
+],
 "leisure/slipway":[
 "hajócsúszda",
 "Sólya"
@@ -3845,6 +4028,9 @@
 "leisure/stadium":[
 "sportközpont",
 "Stadion"
+],
+"leisure/summer_camp":[
+"Nyári tábor"
 ],
 "leisure/swimming_area":[
 "Úszásra kijelölt terület",
@@ -3938,6 +4124,9 @@
 "man_made/carpet_hanger":[
 "Szőnyegporoló"
 ],
+"man_made/ceremonial_gate":[
+"Ceremoniális kapu"
+],
 "man_made/charge_point":[
 "Elektromos töltőoszlop"
 ],
@@ -4010,6 +4199,9 @@
 "man_made/gasometer":[
 "Gázmérő óra",
 "gázmérő óra"
+],
+"man_made/geoglyph":[
+"Geoglifa"
 ],
 "man_made/goods_conveyor":[
 "Szállítószalag",
@@ -4151,6 +4343,9 @@
 "Siló",
 "kukorica",
 "búza"
+],
+"man_made/silo/crop":[
+"Terménysiló"
 ],
 "man_made/ski_jump":[
 "Síugrótorony"
@@ -4335,6 +4530,12 @@
 ],
 "natural":[
 "Természeti forma"
+],
+"natural/arch":[
+"Természetes boltív"
+],
+"natural/arete":[
+"Éles hegygerinc (arête)"
 ],
 "natural/bare_rock":[
 "Csupasz szikla",
@@ -5011,6 +5212,9 @@
 "playground/playhouse":[
 "Házikó"
 ],
+"playground/pump":[
+"Játék vízszivattyú"
+],
 "playground/roundabout":[
 "játék",
 "körforgó",
@@ -5103,6 +5307,12 @@
 "power/generator/method/photovoltaic/location/roof":[
 "Tetőn lévő napelem"
 ],
+"power/generator/method/solar_thermal_collector":[
+"Napkollektor"
+],
+"power/generator/method/solar_thermal_collector/location/roof":[
+"Tetőn lévő napkollektor"
+],
 "power/generator/source/hydro":[
 "vizierőmű",
 "Vízturbina"
@@ -5149,6 +5359,9 @@
 ],
 "power/plant/source/solar":[
 "Naperőmű (termikus)"
+],
+"power/plant/source/solar/photovoltaic":[
+"Napelempark"
 ],
 "power/plant/source/waste":[
 "Hulladékégető erőmű"
@@ -5465,6 +5678,9 @@
 ],
 "roller_coaster/station":[
 "Hullámvasút-állomás"
+],
+"roller_coaster/track":[
+"Hullámvasút-pálya"
 ],
 "seamark":[
 "Hajózásitérkép-jel"
@@ -5908,10 +6124,16 @@
 "Ajándékbolt",
 "ajándéktárgy"
 ],
+"shop/gold_buyer":[
+"Aranyfelvásárló"
+],
 "shop/greengrocer":[
 "gyümölcs",
 "zöldség",
 "Zöldséges"
+],
+"shop/groundskeeping":[
+"Gyep- és kertápolási eszközök boltja"
 ],
 "shop/hairdresser":[
 "hajvágás",
@@ -5961,6 +6183,9 @@
 ],
 "shop/hobby":[
 "Hobbibolt"
+],
+"shop/honey":[
+"Mézbolt"
 ],
 "shop/household_linen":[
 "Lakástextil-szaküzlet"
@@ -6065,6 +6290,9 @@
 "android",
 "okostelefon",
 "iphone"
+],
+"shop/mobile_phone_accessories":[
+"Mobiltelefon-kiegészítő szaküzlet"
 ],
 "shop/model":[
 "makett",
@@ -6221,6 +6449,9 @@
 "halkereskedés",
 "halas",
 "Halbolt"
+],
+"shop/second_hand":[
+"Használtáru-bolt"
 ],
 "shop/sewing":[
 "varrógép",
@@ -6571,6 +6802,9 @@
 "Térkép",
 "térkép"
 ],
+"tourism/information/office":[
+"Tourinform iroda"
+],
 "tourism/information/route_marker":[
 "jelzés",
 "útjelzés",
@@ -6579,6 +6813,9 @@
 "tourism/information/terminal":[
 "kioszk",
 "Információs terminál"
+],
+"tourism/information/visitor_centre":[
+"Látogatóközpont"
 ],
 "tourism/motel":[
 "Motel",
@@ -6698,6 +6935,9 @@
 "traffic_sign/variable_message":[
 "Változó üzenetű tábla"
 ],
+"type/associatedStreet":[
+"Kapcsolódó utca"
+],
 "type/boundary":[
 "Határvonal",
 "határ"
@@ -6708,6 +6948,9 @@
 "országhatár",
 "Közigazgatási határ",
 "településhatár"
+],
+"type/boundary/protected_area":[
+"Védett terület"
 ],
 "type/connectivity":[
 "Sávok kapcsolódása"
@@ -6734,6 +6977,12 @@
 "kresz",
 "Korlátozás",
 "tilalom"
+],
+"type/restriction/no_entry":[
+"Behajtani tilos"
+],
+"type/restriction/no_exit":[
+"Kihajtani tilos"
 ],
 "type/restriction/no_left_turn":[
 "Balra bekanyarodni tilos",
@@ -6784,6 +7033,9 @@
 "type/route/bus":[
 "buszútvonal",
 "Buszvonal"
+],
+"type/route/climbing":[
+"Mászóútvonal"
 ],
 "type/route/detour":[
 "terelés",
@@ -6855,6 +7107,9 @@
 "site",
 "Helyszín",
 "hely"
+],
+"type/site/climbing/area":[
+"Mászóterület"
 ],
 "type/waterway":[
 "csónak",
@@ -7025,6 +7280,9 @@
 "vasúti megállóhely",
 "Vasútállomás"
 ],
+"railway/stop":[
+"Vonat megállási pontja"
+],
 "office/travel_agent":[
 "otp travel",
 "last minute",
@@ -7054,6 +7312,9 @@
 "Erdő (természetes)",
 "erdő",
 "tajga"
+],
+"man_made/geoglyph_multilinestring":[
+"Geoglifa"
 ],
 "leisure/track/athletics/running":[
 "futópálya",
@@ -7111,8 +7372,17 @@
 "highway/path/bicycle_foot":[
 "Gyalog- és kerékpárút"
 ],
+"highway/path/crossing/informal":[
+"Nem hivatalos gyalogosátkelő"
+],
+"highway/path/crossing/marked":[
+"Jelölt gyalogos- és kerékpáros-átkelő"
+],
 "highway/path/crossing/bicycle_foot":[
 "Gyalogos- és kerékpáros-átkelő"
+],
+"highway/footway/crossing/informal":[
+"Nem hivatalos gyalogosátkelő"
 ],
 "highway/footway/crossing/marked":[
 "Jelzett gyalogosátkelő"
@@ -7140,6 +7410,9 @@
 "ruhakészítő",
 "szabóság",
 "mértékutáni"
+],
+"climbing/route":[
+"Mászóútvonal"
 ],
 "building/entrance":[
 "Bejárat / Kijárat",
@@ -7180,10 +7453,19 @@
 "Buszpályaudvar",
 "buszvégállomás"
 ],
+"amenity/college":[
+"Főiskola területe"
+],
 "amenity/coworking_space":[
 "közösségi munkatér",
 "coworking",
 "Közösségi iroda"
+],
+"amenity/dancing_school":[
+"Tánciskola"
+],
+"amenity/driving_school":[
+"Autósiskola"
 ],
 "amenity/embassy":[
 "Követség",
@@ -7195,15 +7477,33 @@
 "hajóállomás",
 "kompkikötő"
 ],
+"amenity/kindergarten":[
+"Óvoda területe"
+],
+"amenity/language_school":[
+"Nyelviskola"
+],
+"amenity/music_school":[
+"Zeneiskola"
+],
 "amenity/nursing_home":[
 "fogyatékosok otthona",
 "öregek otthona",
 "Ápolóotthon"
 ],
+"amenity/school":[
+"Iskola területe"
+],
+"amenity/university":[
+"Egyetem területe"
+],
 "amenity/doctors/podiatry":[
 "gyógyítás",
 "Lábgyógyász",
 "láb"
+],
+"amenity/charging_station/charging_station_bicycle_designated":[
+"Elektromos kerékpár töltőállomás"
 ],
 "aerialway/station":[
 "Kötélpályás felvonó állomása",

@@ -5844,6 +5844,10 @@ beşe beş futbol"
 "tren i̇stasyonu",
 "Gar"
 ],
+"railway/stop":[
+"tren yol üstü i̇ndirme/bindirme noktası",
+"Tren Yolcu İndirme/Bindirme Noktası"
+],
 "office/travel_agent":[
 "turizm acentası",
 "Turizm Acentası"

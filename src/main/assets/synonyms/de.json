@@ -1529,11 +1529,11 @@
 "amenity/parking_surface":[
 "oberirdisches parkgelände",
 "parkplätze im erdgeschoss",
-"Parkplatz im Freien",
 "oberirdischer parkplatz",
 "parkplätze auf straßenebene",
 "parkplatz",
-"freiluftparkplätze"
+"freiluftparkplätze",
+"Parkplatz"
 ],
 "amenity/payment_centre":[
 "Zahlstelle",
@@ -8704,6 +8704,11 @@ schuhreinigungsstation",
 "Schaltanlage",
 "stromschaltanlage"
 ],
+"power/terminal":[
+"Anschlusspunkt an Gebäude",
+"terminal",
+"verbindungspunkt"
+],
 "power/tower":[
 "hauptstrommast",
 "Hochspannungsmast",
@@ -11245,6 +11250,10 @@ herrenfriseur"
 "railway/station":[
 "eisenbahn-station",
 "Eisenbahn-Station"
+],
+"railway/stop":[
+"Eisenbahn-Halteplatz",
+"eisenbahn-halteplatz"
 ],
 "office/travel_agent":[
 "reiseveranstalter",

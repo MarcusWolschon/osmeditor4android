@@ -189,6 +189,9 @@
 "bife",
 "pivnica"
 ],
+"amenity/bar/lgbtq":[
+"Bar LGBT+"
+],
 "amenity/bbq":[
 "Žar"
 ],
@@ -295,6 +298,16 @@
 "amenity/community_centre/community_hall":[
 "Dom skupnosti"
 ],
+"amenity/community_centre/cultural_centre":[
+"kulturno središče",
+"kulturni center",
+"Kulturno središče"
+],
+"amenity/community_centre/lgbtq":[
+"Središče skupnosti LGBT+",
+"središče skupnosti lgbt+",
+"center skupnosti lgbt+"
+],
 "amenity/community_centre/parish_hall":[
 "Župnijski dom"
 ],
@@ -332,14 +345,32 @@
 "zdravnik",
 "Zdravnik"
 ],
+"amenity/doctors/allergology":[
+"Alergologija"
+],
 "amenity/doctors/cardiology":[
 "Kardiolog"
+],
+"amenity/doctors/child_psychiatry":[
+"Otroška in mladostniška psihiatrija"
 ],
 "amenity/doctors/dermatology":[
 "Dermatolog"
 ],
+"amenity/doctors/gastroenterology":[
+"Gastroenterologija"
+],
+"amenity/doctors/gynaecology":[
+"Porodništvo / ginekologija"
+],
 "amenity/doctors/haematology":[
 "Hematolog"
+],
+"amenity/doctors/nephrology":[
+"Nefrologija"
+],
+"amenity/doctors/neurology":[
+"Nevrologija"
 ],
 "amenity/doctors/neurosurgery":[
 "Nevrokirurg"
@@ -347,8 +378,50 @@
 "amenity/doctors/oncology":[
 "Onkolog"
 ],
+"amenity/doctors/ophthalmology":[
+"Oftalmologija"
+],
+"amenity/doctors/orthopaedics":[
+"Ortopedska kirurgija"
+],
+"amenity/doctors/otolaryngology":[
+"Otolaringologija"
+],
+"amenity/doctors/paediatrics":[
+"Pediatrija"
+],
+"amenity/doctors/pathology":[
+"Patologija"
+],
 "amenity/doctors/plastic_surgery":[
 "Plastični kirurg"
+],
+"amenity/doctors/proctology":[
+"Kolorektalna kirurgija"
+],
+"amenity/doctors/psychiatrist":[
+"Psihiatrija"
+],
+"amenity/doctors/pulmonology":[
+"Pulmologija"
+],
+"amenity/doctors/radiology":[
+"Radiologija"
+],
+"amenity/doctors/rheumatology":[
+"Revmatologija"
+],
+"amenity/doctors/surgery":[
+"Splošna kirurgija"
+],
+"amenity/doctors/trauma":[
+"Travmatološka kirurgija"
+],
+"amenity/doctors/urology":[
+"Urologija"
+],
+"amenity/dog_toilet":[
+"Pasje stranišče"
 ],
 "amenity/dojo":[
 "borilne veščine",
@@ -386,6 +459,12 @@
 ],
 "amenity/fast_food/chinese":[
 "Kitajska hitra hrana"
+],
+"amenity/fast_food/indian":[
+"Indijska hitra hrana"
+],
+"amenity/fast_food/mexican":[
+"Mehiška hitra hrana"
 ],
 "amenity/fire_station":[
 "Gasilska postaja",
@@ -456,6 +535,9 @@
 "slaščičarna",
 "bistro"
 ],
+"amenity/ice_cream/frozen_yogurt":[
+"Trgovina z zmrznjenim jogurtom"
+],
 "amenity/internet_cafe":[
 "internet kafe",
 "kava",
@@ -467,6 +549,9 @@
 "Internet Cafe",
 "internet"
 ],
+"amenity/kitchen":[
+"Skupna kuhinja"
+],
 "amenity/letter_box":[
 "Poštni nabiralnik"
 ],
@@ -477,12 +562,21 @@
 "amenity/library_dropoff":[
 "Nabiralnik za vračanje knjig"
 ],
+"amenity/lounger":[
+"Ležalnik"
+],
+"amenity/love_hotel":[
+"Ljubezenski hotel"
+],
 "amenity/marketplace":[
 "Tržnica",
 "trg"
 ],
 "amenity/monastery":[
 "Posest samostana"
+],
+"amenity/money_transfer":[
+"Postaja za prenos denarja"
 ],
 "amenity/mortuary":[
 "Mrtvašnica"
@@ -494,6 +588,9 @@
 "disko",
 "diskoteka",
 "Nočni klub"
+],
+"amenity/nightclub/lgbtq":[
+"Nočni klub LGBT+"
 ],
 "amenity/parking":[
 "Parkirišče"
@@ -534,6 +631,9 @@
 "amenity/pharmacy":[
 "Lekarna"
 ],
+"amenity/photo_booth":[
+"Fotokabina"
+],
 "amenity/place_of_worship":[
 "kraj čaščenja",
 "Verski objekt",
@@ -552,11 +652,20 @@
 "amenity/place_of_worship/christian/jehovahs_witness":[
 "Kraljeva dvorana Jehovovih prič"
 ],
+"amenity/place_of_worship/christian/la_luz_del_mundo":[
+"Svetišče La Luz del Mundo"
+],
+"amenity/place_of_worship/christian/quaker":[
+"Zborna hiša kvekerjev"
+],
 "amenity/place_of_worship/hindu":[
 "Hindujski tempel"
 ],
 "amenity/place_of_worship/jewish":[
 "Judovska sinagoga"
+],
+"amenity/place_of_worship/multifaith":[
+"Večversko mesto čaščenja"
 ],
 "amenity/place_of_worship/muslim":[
 "Muslimanska mošeja"
@@ -601,6 +710,9 @@
 ],
 "amenity/pub/lgbtq":[
 "Pivnica LGBTQ+"
+],
+"amenity/pub/microbrewery":[
+"Pivnica"
 ],
 "amenity/public_bath":[
 "kopališče",
@@ -660,6 +772,9 @@
 "amenity/restaurant/french":[
 "Francoska restavracija"
 ],
+"amenity/restaurant/georgian":[
+"Gruzijska restavracija"
+],
 "amenity/restaurant/german":[
 "Nemška restavracija"
 ],
@@ -681,14 +796,23 @@
 "amenity/restaurant/mexican":[
 "Mehiška restavracija"
 ],
+"amenity/restaurant/noodle":[
+"Restavracija z rezanci"
+],
 "amenity/restaurant/pizza":[
 "Picerija"
+],
+"amenity/restaurant/ramen":[
+"Ramen restavracija"
 ],
 "amenity/restaurant/seafood":[
 "Restavracija z morsko hrano"
 ],
 "amenity/restaurant/spanish":[
 "Španska restavracija"
+],
+"amenity/restaurant/sushi":[
+"Restavracija s sušijem"
 ],
 "amenity/restaurant/thai":[
 "Tajska restavracija"
@@ -711,9 +835,25 @@
 "zaklon",
 "bivak"
 ],
+"amenity/shelter/gazebo":[
+"Gazebo"
+],
+"amenity/shelter/public_transport":[
+"Zavetje javnega prevoza"
+],
+"amenity/shelter/sun_shelter":[
+"Zavetje pred soncem"
+],
 "amenity/shower":[
 "Tuš",
 "prha"
+],
+"amenity/smoking_area":[
+"območje za kadilce",
+"prostor za kadilce",
+"območje za kajenje",
+"Prostor za kajenje",
+"prostor za kajenje"
 ],
 "amenity/social_facility":[
 "zdravstvo",
@@ -820,6 +960,14 @@
 "amenity/townhall/city":[
 "Mestna dvorana"
 ],
+"amenity/toy_library":[
+"izposoja igrač",
+"Izposojevalnica igrač",
+"izposojevalnica igrač"
+],
+"amenity/trolley_bay":[
+"Prostor za nakupovalne vozičke"
+],
 "amenity/vehicle_inspection":[
 "Pregled / inšpekcija vozil"
 ],
@@ -831,6 +979,9 @@
 ],
 "amenity/vending_machine/bottle_return":[
 "Naprava za vračilo steklenic"
+],
+"amenity/vending_machine/bread":[
+"Avtomat za kruh"
 ],
 "amenity/vending_machine/cigarettes":[
 "Avtomat za cigarete"
@@ -845,8 +996,25 @@
 "amenity/vending_machine/drinks":[
 "Avtomat za pijače"
 ],
+"amenity/vending_machine/eggs":[
+"Avtomat za jajca"
+],
+"amenity/vending_machine/feminine_hygiene":[
+"Avtomat za izdelke za žensko higieno"
+],
+"amenity/vending_machine/flowers":[
+"avtomat za cvetlice",
+"Avtomat za cvetlice",
+"avtomat za rože"
+],
+"amenity/vending_machine/food":[
+"Avtomat za hrano"
+],
 "amenity/vending_machine/food/snacks":[
 "Avtomat za prigrizke"
+],
+"amenity/vending_machine/fuel":[
+"Avtomat za gorivo"
 ],
 "amenity/vending_machine/ice_cream":[
 "avtomat za sladoled",
@@ -870,6 +1038,9 @@
 "list",
 "kartice",
 "avtomat"
+],
+"amenity/vending_machine/pizza":[
+"Avtomat za pice"
 ],
 "amenity/vending_machine/public_transport_tickets":[
 "tramvaj",
@@ -922,11 +1093,22 @@
 "area/highway/traffic_island":[
 "Območje prometnega otoka"
 ],
+"attraction":[
+"Zanimivost"
+],
 "attraction/amusement_ride":[
 "Zabaviščna vožnja"
 ],
 "attraction/animal":[
 "Ograda za živali"
+],
+"attraction/bungee_jumping":[
+"Skakanje z elastiko"
+],
+"attraction/maze":[
+"blodnjak",
+"Blodnjak",
+"labirint"
 ],
 "attraction/train":[
 "Turistični vlak"
@@ -1037,11 +1219,21 @@
 "barrier/wall/noise_barrier":[
 "Zvočna pregrada"
 ],
+"barrier/yes":[
+"Ovira (neopredeljene vrste)"
+],
 "boundary/hazard":[
 "Nevarno območje"
 ],
 "bridge/support":[
 "Podpora mostu"
+],
+"bridge/support/pier":[
+"mostni steber",
+"mostni podpornik",
+"Mostni podpornik",
+"steber mostu",
+"podpornik mostu"
 ],
 "building":[
 "hiša",
@@ -1049,6 +1241,9 @@
 "stavba",
 "zgradba",
 "Zgradba"
+],
+"building/allotment_house":[
+"Vrtičkarska hiša"
 ],
 "building/apartments":[
 "Večstanovanjska zgradba"
@@ -1074,6 +1269,9 @@
 "Koča",
 "kabina",
 "brunarica"
+],
+"building/carport":[
+"Avtomobilski nadstrešek"
 ],
 "building/cathedral":[
 "Katedrala"
@@ -1138,6 +1336,9 @@
 "topla greda",
 "Rastlinjak"
 ],
+"building/hangar":[
+"Hangarska zgradba"
+],
 "building/hospital":[
 "bolnišnica",
 "Bolnišnica",
@@ -1154,6 +1355,12 @@
 ],
 "building/house/terraced":[
 "Vrstna hiša"
+],
+"building/houseboat":[
+"hiša na vodi",
+"plavajoča hiša",
+"Plavajoča hiša",
+"hiša-čoln"
 ],
 "building/hut":[
 "dom",
@@ -1234,14 +1441,44 @@
 "Hlev",
 "štala"
 ],
+"building/stadium":[
+"Zgradba stadiona"
+],
+"building/static_caravan":[
+"premična hiška",
+"mobilni dom",
+"Premična hiška",
+"premični dom",
+"mobilna hiška"
+],
 "building/sty":[
-"Svinjak"
+"Svinjak",
+"svinjak"
 ],
 "building/synagogue":[
-"Zgradba sinagoge"
+"zgradba sinagoge",
+"judovska shodnica",
+"zgradba judovske shodnice",
+"Zgradba sinagoge",
+"stavba judovske shodnice",
+"sinagoga",
+"stavba sinagoge"
 ],
 "building/temple":[
-"Zgradba svetišča / templja"
+"Zgradba svetišča / templja",
+"tempeljska zgradba",
+"svetiščna zgradba",
+"svetiščna stavba",
+"stavba svetišča",
+"tempeljska stavba",
+"svetišče",
+"zgradba svetišča",
+"stavba templja",
+"zgradba templja",
+"tempelj"
+],
+"building/tent":[
+"Trajen šotor"
 ],
 "building/terrace":[
 "Niz vrstnih hiš"
@@ -1493,8 +1730,17 @@
 "vinoteka",
 "vinska klet"
 ],
+"demolished/building":[
+"Nedavno podrta zgradba"
+],
+"disused/shop":[
+"Trajno zaprta trgovina"
+],
 "education":[
 "Izobraževalna ustanova"
+],
+"education/college":[
+"Univerzitetni kampus"
 ],
 "education/dancing_school":[
 "Plesna šola"
@@ -1511,11 +1757,17 @@
 "education/music_school":[
 "Glasbena šola"
 ],
+"education/prep_school":[
+"Šola za pripravo na izpite / inštrukcije"
+],
 "education/school":[
 "Šolsko območje"
 ],
 "education/university":[
 "Univerzitetno območje"
+],
+"education/yes":[
+"Izobraževalna ustanova (neopredeljene vrste)"
 ],
 "embankment":[
 "Nasip"
@@ -1551,6 +1803,9 @@
 "emergency/first_aid_kit":[
 "prva pomoč",
 "Komplet prve pomoči"
+],
+"emergency/landing_site":[
+"Mesto za pristajanje v sili"
 ],
 "emergency/life_ring":[
 "plavalni obroč",
@@ -1667,12 +1922,39 @@
 "healthcare/alternative/homeopathy":[
 "Homeopat"
 ],
+"healthcare/alternative/naturopathy":[
+"Naturopat"
+],
+"healthcare/alternative/osteopathy":[
+"Osteopat"
+],
+"healthcare/alternative/traditional_chinese_medicine":[
+"Zdravnik tradicionalne kitajske medicine"
+],
+"healthcare/audiologist":[
+"Avdiolog"
+],
 "healthcare/birthing_center":[
 "Porodnišnica"
+],
+"healthcare/blood_donation":[
+"Center za darovanje krvi"
+],
+"healthcare/counselling":[
+"Svetovalni center"
+],
+"healthcare/dentist/orthodontics":[
+"Ortodont"
 ],
 "healthcare/hospice":[
 "Hospic",
 "umirajoči"
+],
+"healthcare/laboratory":[
+"Zdravstveni laboratorij"
+],
+"healthcare/midwife":[
+"Porodno babištvo"
 ],
 "healthcare/psychotherapist":[
 "Psihoterapevt"
@@ -3424,6 +3706,9 @@
 "shop/cosmetics":[
 "Kozmetična trgovina"
 ],
+"shop/country_store":[
+"Trgovina s kmetijskimi potrebščinami"
+],
 "shop/curtain":[
 "Trgovina z zavesami",
 "zavese",
@@ -3431,6 +3716,9 @@
 ],
 "shop/dairy":[
 "Mlekarna"
+],
+"shop/deli":[
+"Delikatesa"
 ],
 "shop/department_store":[
 "Veleblagovnica",
@@ -3520,6 +3808,9 @@
 "shop/gas":[
 "Trgovina s plinskimi jeklenkami"
 ],
+"shop/general":[
+"Splošna trgovina"
+],
 "shop/gift":[
 "Prodajalna daril",
 "darila"
@@ -3552,6 +3843,9 @@
 "shop/hardware":[
 "Železnina",
 "izdelki iz kovin"
+],
+"shop/health_food":[
+"Trgovina z zdravo hrano"
 ],
 "shop/hearing_aids":[
 "Trgovina s slušnimi pripomočki"
@@ -3683,6 +3977,9 @@
 "Foto trgovina",
 "prodajalna fotografske opreme"
 ],
+"shop/piercing":[
+"Studio za piercing"
+],
 "shop/pottery":[
 "trgovina z lončenino",
 "lončarna",
@@ -3722,6 +4019,9 @@
 "Ribarnica",
 "ribe",
 "škampi"
+],
+"shop/sewing":[
+"Trgovina s šiviljskim materialom"
 ],
 "shop/shoe_repair":[
 "Popravljalnica čevljev"
@@ -3908,6 +4208,9 @@
 "šotor",
 "kamping"
 ],
+"tourism/camp_site/group_only":[
+"Območje skupinskega taborjenja"
+],
 "tourism/caravan_site":[
 "parkirišče za karavaning",
 "Parkirišče za avtodome"
@@ -3952,7 +4255,9 @@
 "Označevalec poti"
 ],
 "tourism/information/visitor_centre":[
-"Središče za obiskovalce"
+"center za obiskovalce",
+"Središče za obiskovalce",
+"središče za obiskovalce"
 ],
 "tourism/motel":[
 "Motel",
@@ -3963,7 +4268,10 @@
 "Muzej"
 ],
 "tourism/museum/history":[
-"Zgodovinski muzej"
+"Zgodovinski muzej",
+"zgodovinski muzej",
+"muzej za zgodovino",
+"muzej zgodovine"
 ],
 "tourism/picnic_site":[
 "piknik prostor",
@@ -3983,6 +4291,9 @@
 "tourism/zoo":[
 "Živalski vrt",
 "zoo"
+],
+"tourism/zoo/safari":[
+"Safari park"
 ],
 "traffic_calming":[
 "grbine za umirjanje prometa",
@@ -4010,6 +4321,9 @@
 ],
 "traffic_calming/island":[
 "Otok za umirjanje prometa"
+],
+"traffic_calming/mini_bumps":[
+"Mali ležeči policaji"
 ],
 "traffic_calming/rumble_strip":[
 "tresavke",
@@ -4047,7 +4361,12 @@
 "administrativna meja"
 ],
 "type/boundary/protected_area":[
+"zaščiteno območje",
+"zavarovano območje",
 "Zaščiteno območje"
+],
+"type/connectivity":[
+"Pasovna povezljivost"
 ],
 "type/multipolygon":[
 "zbirka poligonov",
@@ -4057,6 +4376,12 @@
 "type/restriction":[
 "prepovedano",
 "Prepoved"
+],
+"type/restriction/no_entry":[
+"Ni vstopa"
+],
+"type/restriction/no_exit":[
+"Ni izhoda"
 ],
 "type/restriction/no_left_turn":[
 "zavijanje levo ni dovoljeno",
@@ -4436,6 +4761,9 @@
 "amenity/bus_station":[
 "Avtobusna postaja / Terminal"
 ],
+"amenity/college":[
+"Univerzitetni kampus"
+],
 "amenity/coworking_space":[
 "Prostor za sodelo"
 ],
@@ -4467,6 +4795,9 @@
 "dom za oskrbo",
 "bolnišnični dom",
 "dom za starostnike"
+],
+"amenity/prep_school":[
+"Šola za pripravo na izpite / inštrukcije"
 ],
 "amenity/school":[
 "Šolsko območje"

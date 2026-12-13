@@ -2584,16 +2584,17 @@
 "shop/shoes":[
 "footwear",
 "shoe store",
-"cleats",
 "oxfords",
 "slippers",
 "sneakers",
-"clogs",
 "heels",
-"boots",
 "Shoe Shop",
 "sandals",
-"loafers"
+"shoes",
+"loafers",
+"cleats",
+"clogs",
+"boots"
 ],
 "shop/sports":[
 "sporting goods store",

@@ -1247,6 +1247,11 @@
 "Locker postal",
 "locker"
 ],
+"amenity/parking":[
+"estacionamento",
+"Estacionamento",
+"parada"
+],
 "amenity/parking/multi-storey":[
 "estacionamento de carros multinível",
 "Estacionamento de carros multinível"
@@ -1286,6 +1291,13 @@
 "amenity/parking_space/disabled":[
 "Estacionamento acessível",
 "estacionamento acessível"
+],
+"amenity/parking_surface":[
+"at-grade",
+"parque de estacionamento",
+"surface",
+"Estacionamento de superfície",
+"estacionar"
 ],
 "amenity/payment_centre":[
 "Centro de pagamento",
@@ -2007,6 +2019,19 @@
 "biblioteca de brinquedos",
 "sala de jogos",
 "brinquedoteca"
+],
+"amenity/traffic_park":[
+"children''s traffic park",
+"bicycle safety centre",
+"trânsito",
+"aprendizagem",
+"conduzir",
+"learn to ride centre",
+"traffic playground",
+"Parque de condução infantil",
+"sinais",
+"sinalização",
+"traffic garden"
 ],
 "amenity/trolley_bay":[
 "abrigo",
@@ -3999,6 +4024,18 @@
 "hospital",
 "clínica"
 ],
+"healthcare/blood_donation":[
+"sangue",
+"banco de sangue",
+"doação de sangue",
+"hemocentro",
+"Hemocentro",
+"transfusão de sangue"
+],
+"healthcare/counselling":[
+"centro de aconselhamento",
+"Centro de aconselhamento"
+],
 "healthcare/dentist/orthodontics":[
 "ortodontista",
 "Ortodontista"
@@ -4142,6 +4179,12 @@
 ],
 "highway/crossing/informal":[
 "Travessia informal"
+],
+"highway/crossing/traffic_signals":[
+"travessia de bicicletas com sinal",
+"travessia de pedestres com sinal",
+"sinal de travessia de pedestres",
+"Faixa de pedestres com semáforo"
 ],
 "highway/crossing/uncontrolled":[
 "zebra",
@@ -10564,6 +10607,10 @@
 "terminal",
 "estação",
 "trilhos"
+],
+"railway/stop":[
+"localização de parada de trem",
+"Local de parada de trem"
 ],
 "office/travel_agent":[
 "Agência de Viagens",

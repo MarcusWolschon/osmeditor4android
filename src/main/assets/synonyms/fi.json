@@ -306,7 +306,7 @@
 "amenity/bicycle_parking":[
 "lukkopaikka",
 "pyöräparkki",
-"Pyöräpysäköinti",
+"Polkupyöräpysäköinti",
 "pyöräpysäköinti",
 "pyöräpaikka",
 "pyöräteline",
@@ -318,7 +318,7 @@
 "polkupyöräparkki"
 ],
 "amenity/bicycle_parking/building":[
-"Pyöräpysäköintihalli",
+"Polkypyöräpysäköintihalli",
 "pyörän säilytys",
 "pyöräpysäköinti",
 "pyöräteline",
@@ -561,6 +561,12 @@
 "amenity/community_centre/chitalishte_BG":[
 "yhteisökeskus",
 "Chitalishte"
+],
+"amenity/community_centre/cultural_centre":[
+"Kulttuurikeskus"
+],
+"amenity/community_centre/family_centre":[
+"Perhekeskus"
 ],
 "amenity/community_centre/lgbtq":[
 "Seksuaalivähemmistöjen yhteisökeskus"
@@ -1070,6 +1076,9 @@
 "amenity/parcel_locker":[
 "Pakettiautomaatti"
 ],
+"amenity/parking":[
+"Pysäköinti"
+],
 "amenity/parking/multi-storey":[
 "parkkihalli",
 "parkkipaikka",
@@ -1084,6 +1093,7 @@
 "Liityntäpysäköintialue"
 ],
 "amenity/parking/street-side":[
+"Kadunvarsipysäköinti",
 "parkki",
 "p-paikka",
 "katu",
@@ -1091,7 +1101,6 @@
 "kadun",
 "auton pysäköinti",
 "tien sivu",
-"Katuun liitetty pysäköintialue",
 "pysäköinti"
 ],
 "amenity/parking/underground":[
@@ -1127,7 +1136,7 @@
 "Liikkumisesteisten pysäköintipaikka"
 ],
 "amenity/parking_surface":[
-"Pintapysäköintialue"
+"Pysäköintikenttä"
 ],
 "amenity/payment_centre":[
 "Maksupalvelu"
@@ -1237,6 +1246,15 @@
 "juutalaisuus",
 "Synagoga",
 "juutalainen"
+],
+"amenity/place_of_worship/multifaith":[
+"Moniuskontoinen palvontapaikka",
+"moniuskonto",
+"palvonta",
+"uskonto",
+"rukoilu",
+"rukous",
+"ekumeeninen"
 ],
 "amenity/place_of_worship/muslim":[
 "muslimi",
@@ -1578,6 +1596,12 @@
 "amenity/shelter/public_transport":[
 "Pysäkkikatos"
 ],
+"amenity/shelter/sun_shelter":[
+"katos",
+"aurinkokatos",
+"Aurinkosuoja",
+"aurinko"
+],
 "amenity/shower":[
 "Suihku"
 ],
@@ -1869,7 +1893,7 @@
 "maksaa",
 "pysäköintimaksu",
 "parkkiautomaatti",
-"Pysäköintimaksuautomaatti",
+"Pysäköintilippuautomaatti",
 "pysäköinti",
 "parkkimaksu"
 ],
@@ -3355,6 +3379,9 @@
 "veripalvelu",
 "verta"
 ],
+"healthcare/counselling":[
+"Terveysneuvonta"
+],
 "healthcare/hospice":[
 "hoito",
 "saattohoito",
@@ -3443,6 +3470,14 @@
 ],
 "highway/crossing/informal":[
 "Epävirallinen ylityspaikka"
+],
+"highway/crossing/traffic_signals":[
+"suojatie",
+"valo-ohjattu",
+"liikennevalo",
+"ylityspaikka",
+"Valo-ohjattu suojatie",
+"valot"
 ],
 "highway/crossing/uncontrolled":[
 "Liikennemerkillä / tiemerkinnöillä merkitty suojatie"
@@ -7012,6 +7047,9 @@
 "railway/narrow_gauge":[
 "Kapearaiteinen rata"
 ],
+"railway/platform_edge":[
+"Laiturin reuna"
+],
 "railway/preserved":[
 "Museorata"
 ],
@@ -8845,6 +8883,12 @@
 "rajoitus",
 "kielto"
 ],
+"type/restriction/no_entry":[
+"Ei sisäänpääsyä"
+],
+"type/restriction/no_exit":[
+"Ei uloskäyntiä"
+],
 "type/restriction/no_left_turn":[
 "Ei saa kääntyä vasemmalle",
 "kääntymiskielto",
@@ -9242,6 +9286,15 @@
 "railway/station":[
 "rautatie",
 "Rautatieasema",
+"rata",
+"asema",
+"pysäkki",
+"juna",
+"raide"
+],
+"railway/stop":[
+"rautatie",
+"Junan pysähtymiskohta",
 "rata",
 "asema",
 "pysäkki",

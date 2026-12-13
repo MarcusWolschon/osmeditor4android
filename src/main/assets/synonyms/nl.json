@@ -950,7 +950,15 @@
 "terugbrengen"
 ],
 "amenity/loading_dock":[
-"Laadkaai"
+"lossen",
+"dok",
+"laadkaai",
+"laadperron",
+"laaddok",
+"losperron",
+"Laad- en-losdok",
+"laden",
+"losdok"
 ],
 "amenity/lounger":[
 "ligstoel",
@@ -1106,9 +1114,9 @@
 ],
 "amenity/photo_booth":[
 "hokje",
-"Pasfotohokje",
 "kotje",
-"foto"
+"foto",
+"Fotohokje"
 ],
 "amenity/place_of_worship":[
 "kerk",
@@ -2132,8 +2140,11 @@
 "Blok"
 ],
 "barrier/bollard":[
+"Paaltje",
 "inzinkbare paal",
-"Paaltjes",
+"paal",
+"rij palen",
+"paaltjes",
 "pollers"
 ],
 "barrier/bollard_line":[
@@ -2368,8 +2379,8 @@
 ],
 "barrier/toll_booth":[
 "tol",
-"Tolhuisje",
 "tolkantoor",
+"Tolpoortje",
 "betalen",
 "heffing"
 ],
@@ -3129,6 +3140,13 @@
 "disused/shop":[
 "Ongebruikte winkel"
 ],
+"education":[
+"Onderwijsinstelling",
+"lessen",
+"leren",
+"school",
+"training"
+],
 "education/dancing_school":[
 "Dansschool"
 ],
@@ -3148,7 +3166,7 @@
 "Bijlesinstituut"
 ],
 "education/school":[
-"Schoolgebied"
+"School"
 ],
 "education/university":[
 "Gebied van universiteit of hogeschool"
@@ -3552,6 +3570,9 @@
 ],
 "highway/crossing/informal":[
 "Informele oversteekplaats"
+],
+"highway/crossing/traffic_signals":[
+"Oversteekplaats met verkeerslichten"
 ],
 "highway/crossing/uncontrolled":[
 "Gemarkeerde oversteekplaats",
@@ -4301,6 +4322,13 @@
 "werf",
 "werfzone"
 ],
+"landuse/education":[
+"educatie",
+"kindcentrum",
+"Gebied van een onderwijsinstelling",
+"campus",
+"schoolgebied"
+],
 "landuse/farmland":[
 "veld",
 "landbouw",
@@ -4741,6 +4769,9 @@
 "leisure/pitch/athletics/hammer_throw":[
 "Baan voor kogelslingeren"
 ],
+"leisure/pitch/athletics/high_jump":[
+"Hoogspringbaan"
+],
 "leisure/pitch/athletics/javelin_throw":[
 "Speerwerpsector"
 ],
@@ -4914,6 +4945,9 @@
 "leisure/sauna":[
 "Sauna"
 ],
+"leisure/schoolyard":[
+"Schoolplein"
+],
 "leisure/slipway":[
 "Botenhelling",
 "te water laten",
@@ -4970,6 +5004,9 @@
 "leisure/stadium":[
 "Stadion",
 "arena"
+],
+"leisure/summer_camp":[
+"Zomerkamp"
 ],
 "leisure/swimming_area":[
 "Natuurlijk zwemgebied"
@@ -6279,6 +6316,9 @@
 "Speelhuis",
 "speelhuis"
 ],
+"playground/pump":[
+"Waterpomp in een speeltuin"
+],
 "playground/roundabout":[
 "Speelplein-draaimolen",
 "ronddraaiend platform",
@@ -6479,6 +6519,9 @@
 "Oliecentrale"
 ],
 "power/plant/source/solar":[
+"Zonnepark"
+],
+"power/plant/source/solar/photovoltaic":[
 "Zonnepark"
 ],
 "power/plant/source/waste":[
@@ -6730,6 +6773,9 @@
 "railway":[
 "Spoorwegvoorziening"
 ],
+"railway/abandoned":[
+"Achtergelaten spoorweg"
+],
 "railway/buffer_stop":[
 "stootjuk",
 "Stootblok"
@@ -6902,6 +6948,9 @@
 "seamark/mooring":[
 "aanmeerpaal",
 "Aanmeerpunt"
+],
+"seamark/offshore_platform":[
+"Boorplatform"
 ],
 "shop":[
 "Winkel",
@@ -7735,6 +7784,9 @@
 "film",
 "camera"
 ],
+"shop/piercing":[
+"Piercing winkel"
+],
 "shop/pottery":[
 "Winkel voor aardewerk",
 "winkel voor aardewerk"
@@ -7755,6 +7807,9 @@
 "vuurpijlen",
 "nieuwjaar",
 "buskruit"
+],
+"shop/radiotechnics":[
+"Winkel voor radio- en elektronische componenten"
 ],
 "shop/religion":[
 "kerk",
@@ -7957,6 +8012,9 @@
 "Drinkwaterwinkel",
 "waterwinkel",
 "flessenwaterwinkel"
+],
+"shop/water_sports":[
+"Watersport-/Zwemwinkel"
 ],
 "shop/weapons":[
 "munitie",
@@ -8749,6 +8807,10 @@
 "Treinstation",
 "spoorwegstation"
 ],
+"railway/stop":[
+"treinstop",
+"Treinstopplaats"
+],
 "office/travel_agent":[
 "Reisbureau",
 "reisbureau"
@@ -8999,7 +9061,7 @@
 "Bijlesinstituut"
 ],
 "amenity/school":[
-"Schoolgebied"
+"School"
 ],
 "amenity/university":[
 "Gebied van universiteit of hogeschool"

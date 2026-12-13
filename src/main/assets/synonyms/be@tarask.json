@@ -44,6 +44,9 @@
 "amenity/bench":[
 "Лаўка"
 ],
+"amenity/bicycle_parking":[
+"Роварная стаянка"
+],
 "amenity/bicycle_parking/building":[
 "Роварны ґараж"
 ],
@@ -120,14 +123,32 @@
 "amenity/mortuary":[
 "Морґ"
 ],
+"amenity/motorcycle_parking":[
+"Стаянка для матацыклаў"
+],
+"amenity/motorcycle_rental":[
+"Арэнда матацыклаў"
+],
 "amenity/nightclub":[
 "Начны клюб"
+],
+"amenity/parking":[
+"Стаянка"
 ],
 "amenity/parking/multi-storey":[
 "Багатапавярховы ґараж"
 ],
+"amenity/parking/street-side":[
+"Стаянка абапал вуліцы"
+],
+"amenity/parking/underground":[
+"Падземная стаянка"
+],
 "amenity/parking_entrance":[
-"Уезд і выезд з ґаражнага паркінґу"
+"Заезд і выезд з ґаражнай стаянкі"
+],
+"amenity/parking_space":[
+"Месца на стаянцы"
 ],
 "amenity/payment_centre":[
 "Цэнтр аплаты"
@@ -189,6 +210,9 @@
 ],
 "amenity/studio":[
 "Студыя"
+],
+"amenity/taxi/motorcycle_taxi":[
+"Стаянка мотатаксі"
 ],
 "amenity/telephone":[
 "Тэлефон"
@@ -255,6 +279,9 @@
 ],
 "barrier/kerb":[
 "Бардзюр"
+],
+"barrier/motorcycle_barrier":[
+"Матацыклетны бар'ер"
 ],
 "barrier/stile":[
 "Пералаз"
@@ -535,6 +562,12 @@
 "highway/motorway":[
 "Аўтамагістраль"
 ],
+"highway/motorway_junction":[
+"Зьезд аўтамагістралі"
+],
+"highway/motorway_link":[
+"Заезд аўтамагістралі"
+],
 "highway/path":[
 "Сьцежка"
 ],
@@ -543,6 +576,9 @@
 ],
 "highway/primary":[
 "Галоўная дарога"
+],
+"highway/raceway":[
+"Гонкавы мотатрэк"
 ],
 "highway/residential":[
 "Дарога жылога раёну"
@@ -567,6 +603,9 @@
 ],
 "highway/service/driveway":[
 "Пад’язная дарога"
+],
+"highway/service/parking_aisle":[
+"Праезд на стаянцы"
 ],
 "highway/steps":[
 "Сходы"
@@ -712,6 +751,9 @@
 "leisure/stadium":[
 "Стадыён"
 ],
+"leisure/track":[
+"Гонкавы трэк (ня мота)"
+],
 "line":[
 "Лінія"
 ],
@@ -804,6 +846,9 @@
 ],
 "man_made/tower/pagoda":[
 "Паґода"
+],
+"man_made/tunnel":[
+"Зона тунэлю"
 ],
 "man_made/watermill":[
 "Вадзяны млын"
@@ -1006,11 +1051,17 @@
 "playground/slide":[
 "Горка"
 ],
+"playground/structure":[
+"Гульнявая канструкцыя"
+],
 "playground/swing":[
 "Гойданка"
 ],
 "playground/trampoline":[
 "Трамплін"
+],
+"playground/tunnel_tube":[
+"Гульнявы тунэль"
 ],
 "point":[
 "Пункт"
@@ -1021,8 +1072,35 @@
 "power/transformer":[
 "Трансфарматар"
 ],
+"public_transport/platform/subway":[
+"Плятформа мэтро"
+],
+"public_transport/platform/subway_point":[
+"Прыпынак мэтро / Плятформа"
+],
+"public_transport/station_subway":[
+"Станцыя мэтро"
+],
+"public_transport/stop_position":[
+"Месца прыпынку"
+],
+"public_transport/stop_position_subway":[
+"Месца спыну цягніку"
+],
+"public_transport/stop_position_tram":[
+"Трамвайны прыпынак"
+],
+"public_transport/stop_position_trolleybus":[
+"Тралейбусны прыпынак"
+],
 "railway/level_crossing":[
 "Чыгуначны пераезд"
+],
+"railway/subway":[
+"Мэтрапалітэн"
+],
+"railway/subway_entrance":[
+"Уваход мэтро"
 ],
 "relation":[
 "Зьвязак"
@@ -1080,6 +1158,12 @@
 ],
 "shop/mall":[
 "Гандлёвы цэнтар"
+],
+"shop/motorcycle":[
+"Продаж матацыклаў"
+],
+"shop/motorcycle_repair":[
+"Рамонт матацыклаў"
 ],
 "shop/newsagent":[
 "Ґазэтны шапік"
@@ -1172,7 +1256,28 @@
 "Абмежаваньне"
 ],
 "type/route":[
-"Маршрут"
+"Кірунак"
+],
+"type/route/bicycle":[
+"Роварны кірунак"
+],
+"type/route/bus":[
+"Аўтобусны кірунак"
+],
+"type/route/road":[
+"Аўтамабільны кірунак"
+],
+"type/route/subway":[
+"Лінія мэтро"
+],
+"type/route/train":[
+"Чыгуначны кірунак"
+],
+"type/route/tram":[
+"Трамвайны кірунак"
+],
+"type/route/trolleybus":[
+"Тралейбусны кірунак"
 ],
 "type/site":[
 "Пляцоўка"
@@ -1221,6 +1326,12 @@
 ],
 "landuse/reservoir":[
 "Вадасховішча"
+],
+"highway/raceway_unspecific":[
+"Гонкавы мотатрэк"
+],
+"highway/motorway_link-US-CA":[
+"Заезд аўтамагістралі"
 ],
 "craft/locksmith":[
 "Ключны майстар"

@@ -1018,6 +1018,9 @@
 "centre de reciclatge",
 "punt net"
 ],
+"amenity/recycling_container":[
+"Contenidor de reciclatge"
+],
 "amenity/refugee_site":[
 "Camp de refugiats"
 ],
@@ -1039,12 +1042,18 @@
 "amenity/restaurant/asian":[
 "Restaurant asiàtic"
 ],
+"amenity/restaurant/barbecue":[
+"Restaurant de barbacoa"
+],
 "amenity/restaurant/chinese":[
 "Restaurant xinès"
 ],
 "amenity/restaurant/french":[
 "cuina francesa",
 "Restaurant francès"
+],
+"amenity/restaurant/georgian":[
+"Restaurant georgià"
 ],
 "amenity/restaurant/german":[
 "Restaurant alemany",
@@ -1066,16 +1075,28 @@
 "Restaurant japonès",
 "cuina japonesa"
 ],
+"amenity/restaurant/korean":[
+"Restaurant coreà"
+],
 "amenity/restaurant/mexican":[
 "cuina mexicana",
 "Restaurant mexicà"
+],
+"amenity/restaurant/noodle":[
+"Restaurant de fideus orientals"
 ],
 "amenity/restaurant/pizza":[
 "pizzes",
 "Pizzeria"
 ],
+"amenity/restaurant/ramen":[
+"Restaurant de ramen"
+],
 "amenity/restaurant/seafood":[
 "Restaurant de Mariscos"
+],
+"amenity/restaurant/spanish":[
+"Restaurant espanyol"
 ],
 "amenity/restaurant/sushi":[
 "Restaurant de sushi"
@@ -1087,6 +1108,9 @@
 "amenity/restaurant/turkish":[
 "Restaurant turc",
 "cuina turca"
+],
+"amenity/restaurant/ukrainian":[
+"Restaurant ucraïnés"
 ],
 "amenity/restaurant/vietnamese":[
 "Restaurant vietnamita"
@@ -1210,8 +1234,14 @@
 "complex de cines",
 "cinema"
 ],
+"amenity/theatre/type/amphi":[
+"Amfiteatre"
+],
 "amenity/ticket_validator":[
-"Validador de bitllets"
+"Validador de bitllets",
+"validadora de bitllets",
+"torns de validació",
+"màquina validadora"
 ],
 "amenity/toilets":[
 "lavabo",
@@ -1293,11 +1323,17 @@
 "cascos",
 "mòbil"
 ],
+"amenity/vending_machine/elongated_coin":[
+"Màquina expenedora de monedes planes"
+],
 "amenity/vending_machine/excrement_bags":[
 "Dispensador de bosses per a excrements"
 ],
 "amenity/vending_machine/feminine_hygiene":[
 "Expenedora d'articles d'higiene femenina"
+],
+"amenity/vending_machine/flowers":[
+"Màquina expenedora de flors"
 ],
 "amenity/vending_machine/food":[
 "Màquina expenedora de menjar"
@@ -1336,12 +1372,21 @@
 "segell",
 "correu"
 ],
+"amenity/vending_machine/sweets":[
+"Màquina expenedora de llaminadures"
+],
+"amenity/vending_machine/water":[
+"Màquina expenedora d'aigua potable"
+],
 "amenity/veterinary":[
 "hospital veterinari",
 "cura d'animals",
 "veterinari",
 "clínica per a animals",
 "Veterinari"
+],
+"amenity/veterinary_pharmacy":[
+"Farmàcia veterinària"
 ],
 "amenity/waste/dog_excrement":[
 "Paperera per a excrements de gos"
@@ -1371,6 +1416,9 @@
 ],
 "area/highway":[
 "Àrea de la carretera"
+],
+"area/highway/traffic_island":[
+"Àrea de refugi viari"
 ],
 "attraction":[
 "Atracció"
@@ -1507,6 +1555,9 @@
 "control fronterer",
 "Control de fronteres",
 "control de frontereres"
+],
+"barrier/bus_trap":[
+"Trampa d'autobús"
 ],
 "barrier/cattle_grid":[
 "reixat ramader",
@@ -1884,6 +1935,13 @@
 "tenda",
 "Edifici comercial"
 ],
+"building/riding_hall":[
+"pista eqüestre coberta",
+"pista hípica coberta",
+"arena eqüestre d'interior",
+"pista hípica d'interior",
+"Pista eqüestre d'interior"
+],
 "building/roof":[
 "terrat",
 "teulada",
@@ -1980,6 +2038,7 @@
 "Tomba"
 ],
 "cemetery/sector":[
+"secció de cementeri",
 "Secció de cementiri"
 ],
 "climbing/route_bottom":[
@@ -2504,6 +2563,10 @@
 "highway/crossing/informal":[
 "Camí informal"
 ],
+"highway/crossing/traffic_signals":[
+"Encreuament amb semàfors",
+"pas de vianants amb semàfors"
+],
 "highway/crossing/uncontrolled":[
 "Pas de vianants senyalitzat"
 ],
@@ -2738,6 +2801,9 @@
 "Carrer d'aparcament",
 "carrer de parking"
 ],
+"highway/service_area":[
+"Àrea de servei pavimentada"
+],
 "highway/services":[
 "Àrea de servei",
 "parada de camions",
@@ -2811,6 +2877,9 @@
 "girar 180 graus",
 "canviar de sentit",
 "Cul de sac"
+],
+"highway/unclassified":[
+"Carretera menor / sense classificació"
 ],
 "historic":[
 "Lloc històric",
@@ -2891,11 +2960,23 @@
 "indoor":[
 "Element d'interior"
 ],
+"indoor/area":[
+"Àrea d'interior"
+],
 "indoor/corridor":[
 "Corredor interior"
 ],
+"indoor/door":[
+"Porta d'interior"
+],
+"indoor/elevator":[
+"Buit de l'ascensor d'interior"
+],
 "indoor/room":[
 "Habitació"
+],
+"indoor/wall":[
+"Mur d'interior"
 ],
 "internet_access/wlan":[
 "Punt d'accés Wi-Fi"
@@ -2923,7 +3004,8 @@
 "landuse/cemetery":[
 "cementiri",
 "Cementiri",
-"camp sant"
+"camp sant",
+"cementeri"
 ],
 "landuse/churchyard":[
 "Terrenys d'església"
@@ -3180,7 +3262,11 @@
 "asana"
 ],
 "leisure/fitness_station":[
-"Instal·lació exterior de Fitness"
+"Instal·lació exterior d'exercici",
+"parc de cal·listènia",
+"instal·lació exterior de fitness",
+"gimnàs a l'aire lliure",
+"instal·lacions esportives elementals"
 ],
 "leisure/fitness_station/balance_beam":[
 "Tauló d'exercicis d'equilibri"
@@ -3266,6 +3352,9 @@
 ],
 "leisure/nature_reserve":[
 "Reserva Natural"
+],
+"leisure/outdoor_seating":[
+"Àrea de seients a l'aire lliure"
 ],
 "leisure/park":[
 "verger",
@@ -3713,6 +3802,9 @@
 "punt d'evacuació",
 "punt de salvament",
 "punt de salvació"
+],
+"man_made/telescope":[
+"Telescopi"
 ],
 "man_made/telescope/optical":[
 "Telescopi òptic"
@@ -4878,8 +4970,17 @@
 "seamark/beacon_lateral":[
 "Far de canal"
 ],
+"seamark/buoy_lateral/green":[
+"Boia verda"
+],
+"seamark/buoy_lateral/red":[
+"Boia roja"
+],
 "seamark/mooring":[
 "Amarrament"
+],
+"seamark/offshore_platform":[
+"Plataforma d'alta mar"
 ],
 "shop":[
 "botiga",
@@ -4950,6 +5051,9 @@
 "tenda per a bebès",
 "tenda per a nadons",
 "Botiga per a nadons"
+],
+"shop/bag":[
+"Botiga de bosses i maletes"
 ],
 "shop/bakery":[
 "Fleca",
@@ -6062,6 +6166,12 @@
 "restricció",
 "Restricció"
 ],
+"type/restriction/no_entry":[
+"Sense entrada"
+],
+"type/restriction/no_exit":[
+"Sense sortida"
+],
 "type/restriction/no_left_turn":[
 "Prohibició del gir a l'esquerra",
 "prohibit girar a l'esquerra"
@@ -6140,6 +6250,9 @@
 ],
 "type/route/pipeline":[
 "Traçat d'una canonada"
+],
+"type/route/piste":[
+"Pista/ruta d'esquí"
 ],
 "type/route/railway":[
 "ruta de ferrocarril",
@@ -6434,6 +6547,9 @@
 ],
 "railway/station":[
 "Estació de ferrocarril"
+],
+"railway/stop":[
+"Lloc de parada de tren"
 ],
 "office/travel_agent":[
 "Agència de viatges",

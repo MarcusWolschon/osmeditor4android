@@ -2054,6 +2054,7 @@
 "amenity/vending_machine/bottle_return":[
 "automat na butelki",
 "Automat na butelki",
+"recyklomat",
 "butelki zwrotne"
 ],
 "amenity/vending_machine/bread":[
@@ -7995,6 +7996,11 @@
 "Aparatura rozdzielcza",
 "aparatura rozdzielcza"
 ],
+"power/terminal":[
+"Napowietrzny punkt przyłączenia",
+"napowietrzny punkt przyłączenia",
+"przyłącze napowietrzne"
+],
 "power/tower":[
 "prąd",
 "Słup wysokiego napięcia",
@@ -11134,6 +11140,10 @@
 "Stacja kolejowa (pasażerska)",
 "dworzec kolejowy",
 "stacja kolejowa pasażerska"
+],
+"railway/stop":[
+"Miejsce zatrzymania się pociągu",
+"miejsce zatrzymania się pociągu"
 ],
 "office/travel_agent":[
 "Biuro podróży",

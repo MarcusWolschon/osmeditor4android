@@ -2024,6 +2024,7 @@
 "boots",
 "Shoe Store",
 "sandals",
+"shoes",
 "loafers"
 ],
 "shop/spices":[
@@ -2426,6 +2427,16 @@
 "terminal",
 "track",
 "Train Station",
+"public transportation",
+"train",
+"transportation"
+],
+"railway/stop":[
+"Train Stopping Location",
+"public transit",
+"transit",
+"rail",
+"track",
 "public transportation",
 "train",
 "transportation"
@@ -3103,6 +3114,15 @@
 "power/switchgear":[
 "Switchgear"
 ],
+"power/terminal":[
+"Building Power Anchor",
+"service entrance",
+"attachment",
+"power line attachment",
+"electric terminal",
+"connection",
+"electrical terminal"
+],
 "power/tower":[
 "High-Voltage Tower",
 "pylon",
@@ -3255,6 +3275,10 @@
 "playground/aerialrotator":[
 "Hanging Spinner"
 ],
+"playground/baby_swing":[
+"Baby Swing",
+"swing"
+],
 "playground/balancebeam":[
 "Play Balance Beam"
 ],
@@ -3290,8 +3314,14 @@
 "chin-up bar",
 "Play Horizontal Bar"
 ],
+"playground/ladder":[
+"Play Ladder"
+],
 "playground/map":[
 "Painted Playground Map"
+],
+"playground/platform":[
+"Play Platform"
 ],
 "playground/playhouse":[
 "children's house",
@@ -3301,6 +3331,9 @@
 ],
 "playground/pump":[
 "Play Water Pump"
+],
+"playground/rope_traverse":[
+"Play Rope Traverse"
 ],
 "playground/roundabout":[
 "Play Roundabout",
@@ -3355,6 +3388,9 @@
 ],
 "playground/water":[
 "Play Water Device (unspecified)"
+],
+"playground/wobble_bridge":[
+"Play Wobble Bridge"
 ],
 "playground/zipwire":[
 "zipwire",
@@ -6576,7 +6612,8 @@
 "bicycle path",
 "cycling path",
 "Cycle Path",
-"bike path"
+"bike path",
+"bikeway"
 ],
 "highway/cyclist_waiting_aid":[
 "foot rail",
@@ -11200,6 +11237,7 @@
 "amenity/fast_food/fish_and_chips":[
 "lunch",
 "dining",
+"fish and chips",
 "dinner",
 "french fries",
 "café",

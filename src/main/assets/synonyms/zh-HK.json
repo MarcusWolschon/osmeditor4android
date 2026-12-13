@@ -8010,6 +8010,10 @@
 "鐵路站建築物",
 "火車站"
 ],
+"railway/stop":[
+"鐵路列車停靠位置",
+"鐵路列車停車位置"
+],
 "office/travel_agent":[
 "旅行社",
 "travel agency"

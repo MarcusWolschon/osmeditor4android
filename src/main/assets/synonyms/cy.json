@@ -530,6 +530,9 @@
 "hurio",
 "benthyg"
 ],
+"amenity/car_sharing":[
+"Gorsaf Rannu Ceir"
+],
 "amenity/car_wash":[
 "golchi",
 "Golchi Car",
@@ -1520,6 +1523,9 @@
 "cadair olwyn",
 "anhawster"
 ],
+"amenity/parking_surface":[
+"Maes Parcio Arwynebol"
+],
 "amenity/payment_centre":[
 "talu",
 "siec",
@@ -1646,6 +1652,9 @@
 "iddewiaeth",
 "jwdea",
 "g-d"
+],
+"amenity/place_of_worship/multifaith":[
+"Man Addoli Aml-ffydd"
 ],
 "amenity/place_of_worship/muslim":[
 "islâm",
@@ -2301,6 +2310,9 @@
 "amenity/shelter/public_transport":[
 "Cysgod Cludiant"
 ],
+"amenity/shelter/sun_shelter":[
+"Cysgod Haul"
+],
 "amenity/shower":[
 "Cawod",
 "shower",
@@ -2354,9 +2366,9 @@
 "Cartref Grŵp i'r Henoed"
 ],
 "amenity/social_facility/homeless_shelter":[
+"Cysgod i Bobl Ddigartref",
 "ddi-gartref",
 "di-gartref",
-"Cysgod Pobl Ddigartref",
 "digartrefedd"
 ],
 "amenity/social_facility/nursing_home":[
@@ -2770,6 +2782,9 @@
 "amenity/watering_place":[
 "Man Dŵr i Anifeiliaid"
 ],
+"amenity/weighbridge":[
+"Pont Bwyso"
+],
 "animal/horse_walker":[
 "Cerddwr Ceffylau",
 "hyfforddiant ceffyl"
@@ -3069,6 +3084,9 @@
 ],
 "barrier/motorcycle_barrier":[
 "Rhwystr Beiciau Modur"
+],
+"barrier/planter":[
+"Gwely Plannu (Rhwystr)"
 ],
 "barrier/retaining_wall":[
 "chynnal",
@@ -3562,6 +3580,9 @@
 ],
 "building/temple":[
 "Adeilad Teml"
+],
+"building/tent":[
+"Pabell Barhaol"
 ],
 "building/terrace":[
 "Rhes Teras"
@@ -4085,6 +4106,9 @@
 "Bwncer Tywod",
 "atalfa"
 ],
+"golf/cartpath":[
+"Llwybr Cart Golff"
+],
 "golf/clubhouse":[
 "Clwb Golff"
 ],
@@ -4181,6 +4205,12 @@
 "healthcare/birthing_center":[
 "Canolfan Geni"
 ],
+"healthcare/blood_donation":[
+"Canolfan Rhoi Gwaed"
+],
+"healthcare/counselling":[
+"Canolfan Cwnsela"
+],
 "healthcare/dentist/orthodontics":[
 "Orthodontydd"
 ],
@@ -4209,6 +4239,9 @@
 "llygaid",
 "gwelededd",
 "lasik"
+],
+"healthcare/physiotherapist":[
+"Ffisiotherapydd"
 ],
 "healthcare/podiatrist":[
 "podiatreg",
@@ -4255,6 +4288,9 @@
 ],
 "highway/crossing/informal":[
 "Croesfan Anffurfiol"
+],
+"highway/crossing/traffic_signals":[
+"Croesfan â Goleuadau Traffig"
 ],
 "highway/crossing/uncontrolled":[
 "Croesfan â Marciau"
@@ -4303,6 +4339,9 @@
 ],
 "highway/elevator":[
 "Lifft"
+],
+"highway/emergency_access_point":[
+"Pwynt Mynediad Brys"
 ],
 "highway/emergency_bay":[
 "Safle Stopio Brys",
@@ -4471,6 +4510,9 @@
 "cyffordd",
 "gyffordd"
 ],
+"highway/raceway":[
+"Trac Rasio Chwaraeon Modur"
+],
 "highway/raceway/karting":[
 "Trac Rasio Gwibgerti"
 ],
@@ -4556,6 +4598,9 @@
 "Eil Parcio",
 "ail"
 ],
+"highway/service_area":[
+"Ardal Wasanaeth Balmantog"
+],
 "highway/services":[
 "Ardal Wasanaethau",
 "gwasanaethau"
@@ -4615,6 +4660,9 @@
 ],
 "highway/traffic_signals":[
 "Goleuadau Traffig"
+],
+"highway/trailhead":[
+"Dechrau Llwybr"
 ],
 "highway/trunk":[
 "Cefnffordd"
@@ -4727,8 +4775,14 @@
 "historic/memorial/stolperstein-EU":[
 "Plac Coffa Stolperstein"
 ],
+"historic/millstone":[
+"Maen Melin"
+],
 "historic/monument":[
 "Heneb"
+],
+"historic/pillory":[
+"Rhigod Hanesyddol"
 ],
 "historic/ruins":[
 "Adfeilion"
@@ -4980,6 +5034,18 @@
 "stordy",
 "tryc",
 "bws"
+],
+"landuse/industrial/scrap_yard":[
+"car",
+"ceir",
+"Iard Sborion",
+"gwastraff",
+"sgrap",
+"cerbyd",
+"metel",
+"hen heyrn",
+"sbwriel",
+"haearn"
 ],
 "landuse/industrial/slaughterhouse":[
 "Lladd-dy"
@@ -5239,6 +5305,9 @@
 ],
 "leisure/fitness_station/rings":[
 "Cylchoedd Ymarfer Corff"
+],
+"leisure/fitness_station/sign":[
+"Arwydd Cyfarwyddiadau Ymarfer Corff"
 ],
 "leisure/fitness_station/stairs":[
 "drws",
@@ -6029,6 +6098,9 @@
 "man_made/silo":[
 "Seilo"
 ],
+"man_made/silo/crop":[
+"Seilo Cnydau"
+],
 "man_made/ski_jump":[
 "rhiw",
 "naid sgïo",
@@ -6159,6 +6231,9 @@
 "man_made/tower/communication":[
 "Tŵr Cyfathrebu",
 "twr"
+],
+"man_made/tower/cooling":[
+"Tŵr Oeri"
 ],
 "man_made/tower/diving":[
 "Platfform Plymio"
@@ -6663,10 +6738,9 @@
 "Swyddfa Beirianneg"
 ],
 "office/estate_agent":[
-"tŷ",
-"ty",
 "Swyddfa Asiant Eiddo",
 "gwerthwr tai",
+"gosod eiddo",
 "asiant tai"
 ],
 "office/financial":[
@@ -6734,6 +6808,12 @@
 ],
 "office/political_party":[
 "Swyddfa Blaid Gwleidyddol"
+],
+"office/private_investigator":[
+"Swyddfa Ymchwilydd Preifat"
+],
+"office/property_management":[
+"Swyddfa Reoli Eiddo / Lesio"
 ],
 "office/quango":[
 "Swyddfa Gorff Quasi-Aflywodraethol"
@@ -7045,6 +7125,9 @@
 "power/generator/source/hydro":[
 "Tyrbin Dŵr"
 ],
+"power/generator/source/nuclear":[
+"Adweithydd Niwclear"
+],
 "power/generator/source/wind":[
 "Tyrbin Gwynt"
 ],
@@ -7315,6 +7398,9 @@
 "railway":[
 "Nodwedd Rheilffordd"
 ],
+"railway/abandoned":[
+"Gweddillion Trac Rheilffordd Gweladwy"
+],
 "railway/buffer_stop":[
 "halt",
 "safle",
@@ -7356,11 +7442,17 @@
 "railway/signal":[
 "Signal Rheilffordd"
 ],
+"railway/signal_box":[
+"Caban Signalau"
+],
 "railway/subway":[
 "Trac Tanddaear"
 ],
 "railway/subway_entrance":[
 "Mynedfa Tanddaear"
+],
+"railway/train_wash":[
+"Lle Golchi Trenau"
 ],
 "railway/tram":[
 "Trac Tram"
@@ -9034,6 +9126,12 @@
 "cyfyngfa",
 "ildio"
 ],
+"type/restriction/no_entry":[
+"Dim Mynedfa"
+],
+"type/restriction/no_exit":[
+"Dim Allanfa"
+],
 "type/restriction/no_left_turn":[
 "Dim Troad i'r Chwith"
 ],
@@ -9323,6 +9421,9 @@
 "waterway":[
 "Nodwedd Ffyrdd Dŵr"
 ],
+"waterway/access_point":[
+"Pwynt Mynediad Dyfrffordd"
+],
 "waterway/boatyard":[
 "harbwr",
 "Cei Masnachol",
@@ -9551,6 +9652,14 @@
 "railway/station":[
 "Gorsaf Drenau"
 ],
+"railway/stop":[
+"atal",
+"trafnidiaeth",
+"cyhoeddus",
+"stop",
+"stopio",
+"Lleoliad Safle Trên"
+],
 "office/travel_agent":[
 "awyren",
 "gwyliau",
@@ -9633,6 +9742,9 @@
 ],
 "highway/bus_stop":[
 "Safle Bysiau"
+],
+"highway/raceway_unspecific":[
+"Trac Rasio Chwaraeon Modur"
 ],
 "highway/traffic_sign":[
 "traffordd",

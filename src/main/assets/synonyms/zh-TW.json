@@ -4613,6 +4613,9 @@
 "power/switchgear":[
 "電力開關系統"
 ],
+"power/terminal":[
+"建築物電力線錨定點"
+],
 "power/tower":[
 "高壓電塔"
 ],
@@ -6230,6 +6233,10 @@
 "railway/station":[
 "鐵路車站",
 "火車站"
+],
+"railway/stop":[
+"鐵路列車停靠位置",
+"鐵路列車停車位置"
 ],
 "office/travel_agent":[
 "旅行社",

@@ -7968,6 +7968,16 @@
 "railway/station":[
 "Estación de trens"
 ],
+"railway/stop":[
+"tren",
+"transporte público",
+"transporte",
+"parada",
+"tránsito",
+"ferrocarril",
+"Lugar de parada do tren",
+"punto detención"
+],
 "office/travel_agent":[
 "Axencia de viaxes"
 ],

@@ -2483,6 +2483,12 @@
 "judendom",
 "missionshus"
 ],
+"amenity/place_of_worship/multifaith":[
+"flerreligiös",
+"Flerreligiös plats för religionsutövning",
+"böneplats",
+"plats för religionsutövning"
+],
 "amenity/place_of_worship/muslim":[
 "helgedom",
 "muslim",
@@ -3723,6 +3729,11 @@
 "väderskydd",
 "spårvagnshållplats",
 "Väderskydd för kollektivtrafik"
+],
+"amenity/shelter/sun_shelter":[
+"solskjul",
+"Solskydd",
+"solskydd"
 ],
 "amenity/shower":[
 "duschbad",
@@ -7490,6 +7501,12 @@
 ],
 "highway/crossing/informal":[
 "Informell korsning"
+],
+"highway/crossing/traffic_signals":[
+"Övergångsställe med trafiksignaler",
+"signalreglerat övergångsställe",
+"trafiksignal",
+"övergångsställe med trafiksignaler"
 ],
 "highway/crossing/uncontrolled":[
 "markerad övergång",
@@ -13882,6 +13899,13 @@
 "distributionsställverk",
 "strömställare"
 ],
+"power/terminal":[
+"byggnadsfäste",
+"elanslutning",
+"kraftledningsfäste",
+"Kraftledningsfäste på byggnad",
+"kraftledningsankare"
+],
 "power/tower":[
 "mast",
 "högspänningsmast",
@@ -14575,6 +14599,11 @@
 "smalspårig",
 "smalspårbana",
 "järnväg"
+],
+"railway/platform_edge":[
+"perrongkant",
+"Plattformskant",
+"plattformskant"
 ],
 "railway/preserved":[
 "historisk järnväg",
@@ -17667,6 +17696,12 @@
 "Restriktion",
 "förbehåll"
 ],
+"type/restriction/no_entry":[
+"Infart förbjuden"
+],
+"type/restriction/no_exit":[
+"Utfart förbjuden"
+],
 "type/restriction/no_left_turn":[
 "ingen vänstersväng",
 "Ingen vänstersväng",
@@ -18281,6 +18316,23 @@
 "huvudbangård",
 "hållställe",
 "järnvägsstation",
+"tågstation"
+],
+"railway/stop":[
+"tågterminal",
+"järnvägsstopp",
+"stopposition",
+"hållplats",
+"linjetrafik",
+"transport",
+"tågstopp",
+"kollektivtrafik",
+"järnvägshållplats",
+"tåg",
+"järnvägsterminal",
+"stopposition för tåg",
+"järnvägsstation",
+"Stopposition för tåg",
 "tågstation"
 ],
 "office/travel_agent":[

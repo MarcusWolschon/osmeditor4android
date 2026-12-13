@@ -265,7 +265,7 @@
 ],
 "amenity/charging_station":[
 "전기차",
-"충전소"
+"전기차 충전소"
 ],
 "amenity/charging_station/charging_station_bicycle":[
 "자전거 충전소"
@@ -656,6 +656,12 @@
 ],
 "amenity/parking_space/disabled":[
 "장애인 전용 주차 구역"
+],
+"amenity/parking_surface":[
+"야외주차장",
+"지상 주차장",
+"지상주차장",
+"옥외주차장"
 ],
 "amenity/payment_centre":[
 "세금",
@@ -1336,6 +1342,9 @@
 "barrier/kissing_gate":[
 "목장 문",
 "좁게 열리는 문"
+],
+"barrier/lift_gate":[
+"차단기"
 ],
 "barrier/log":[
 "쓰러진 나무"
@@ -2159,6 +2168,9 @@
 "highway/crossing/informal":[
 "비공식적인 횡단보도"
 ],
+"highway/crossing/traffic_signals":[
+"신호등이 있는 횡단보도"
+],
 "highway/crossing/uncontrolled":[
 "표시가 있는 횡단보도"
 ],
@@ -2253,7 +2265,8 @@
 "highway/footway/access_aisle":[
 "주차장 접근 통로",
 "주차장 보행자 통로",
-"주차장 출입 통로"
+"주차장 출입 통로",
+"주차장 안 보행자 통행로"
 ],
 "highway/footway/conveying":[
 "무빙워크",
@@ -3933,8 +3946,15 @@
 "관공서"
 ],
 "office/government/prosecutor":[
+"공소",
+"지방공소청",
+"고등공소청",
 "검찰",
-"검찰청"
+"공소청",
+"지방검찰청",
+"공소기관",
+"검찰청",
+"고등검찰청"
 ],
 "office/government/register_office":[
 "호적 등기소"
@@ -4353,7 +4373,7 @@
 ],
 "public_transport/platform/bus_tram_point":[
 "노면전차",
-"트램 & 버스 정류소",
+"트램 및 버스 정류소",
 "버스",
 "트램"
 ],
@@ -4485,9 +4505,10 @@
 "터미널",
 "대중교통",
 "노면전차",
-"트램 정거장",
+"큰 트램 정거장",
 "전기",
 "선로",
+"환승센터",
 "트램",
 "철도",
 "역",
@@ -4636,6 +4657,9 @@
 ],
 "railway/narrow_gauge":[
 "협궤 선로"
+],
+"railway/platform_edge":[
+"승강장 끝부분"
 ],
 "railway/preserved":[
 "역사적 선로",
@@ -5822,7 +5846,6 @@
 "승마 경로"
 ],
 "type/route/light_rail":[
-"경전철 운행 경로",
 "경전철 노선",
 "경전철 경로"
 ],
@@ -5857,20 +5880,19 @@
 "도로 노선"
 ],
 "type/route/subway":[
+"지하철 (도시철도) 노선",
 "도시철도",
-"지하철 (도시철도) 운행 경로",
 "지하철 노선",
 "지하철 경로"
 ],
 "type/route/train":[
 "기차 노선",
 "기차 경로",
-"열차 운행 경로"
+"열차 노선"
 ],
 "type/route/tram":[
 "트램 노선",
-"트램 경로",
-"트램 운행 경로"
+"트램 경로"
 ],
 "type/route/trolleybus":[
 "트롤리버스 노선",
@@ -5997,6 +6019,13 @@
 "선로",
 "철도",
 "역",
+"기차"
+],
+"railway/stop":[
+"대중교통",
+"선로",
+"기차 정차 위치",
+"철도",
 "기차"
 ],
 "office/travel_agent":[

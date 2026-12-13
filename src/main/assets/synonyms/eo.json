@@ -7148,7 +7148,7 @@
 "shop/houseware":[
 "Mastrum-aparata vendejo",
 "mastrumaparatoj",
-"manĝ    iloj",
+"manĝiloj",
 "kuirejo",
 "mastrumaj aparatoj",
 "mastrumado",
@@ -8401,6 +8401,12 @@
 "railway/station":[
 "Stacio fervoja",
 "stacidomo fervoja"
+],
+"railway/stop":[
+"fervojo",
+"Haltejo fervoja (haltloko - trako)",
+"trajno",
+"haltejo"
 ],
 "office/travel_agent":[
 "vojaĝagentejo",

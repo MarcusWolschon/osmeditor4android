@@ -2209,8 +2209,8 @@
 "Toilettes à chasse d'eau"
 ],
 "amenity/toilets/disposal/pitlatrine":[
-"toilette sèche",
-"Toilette sèche"
+"Latrine à fosse",
+"latrine à fosse"
 ],
 "amenity/toilets/portable":[
 "toilettes",
@@ -10809,6 +10809,13 @@
 "arrêt",
 "station",
 "gare",
+"train"
+],
+"railway/stop":[
+"emplacement où s'arrête le train",
+"arrêt de train",
+"stop de train",
+"Emplacement où s'arrête le train",
 "train"
 ],
 "office/travel_agent":[

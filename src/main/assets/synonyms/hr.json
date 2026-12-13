@@ -2445,10 +2445,10 @@
 "dupinarij",
 "terarij",
 "zoološki",
-"Životinjska nastamba",
 "majmun",
 "životinja",
-"zoo"
+"zoo",
+"Nastamba za životinje"
 ],
 "attraction/big_wheel":[
 "divovski vrtuljak",
@@ -6532,9 +6532,9 @@
 ],
 "man_made/utility_pole":[
 "stup infrastrukturnih vodova",
+"Komunalni stup",
 "uslužni stup",
-"bandera",
-"komunalni stup"
+"bandera"
 ],
 "man_made/video_wall":[
 "digitalni zaslon",
@@ -6799,8 +6799,8 @@
 "pričvršćena"
 ],
 "natural/saddle":[
-"planinarski prijevoj",
 "sedlo",
+"planinski prijevoj",
 "Prijevoj"
 ],
 "natural/sand":[
@@ -6838,8 +6838,8 @@
 "šiblje"
 ],
 "natural/shingle":[
-"Krupan šljunak",
 "plaža",
+"Krupni šljunak",
 "zaobljeni fragmenti stijena",
 "kamenčići",
 "riječno korito",
@@ -7528,7 +7528,7 @@
 "Farma"
 ],
 "place/hamlet":[
-"Zaseok",
+"Zaselak",
 "seoce",
 "zaseok"
 ],
@@ -8168,10 +8168,10 @@
 ],
 "public_transport/station_monorail":[
 "stanica",
-"Stanica jednotračnog vlaka",
 "javni transport",
 "jednotračni",
 "terminal",
+"Stanica jednotračne željeznice",
 "javni prijevoz"
 ],
 "public_transport/station_subway":[
@@ -8571,11 +8571,11 @@
 "poljoprivredni alati"
 ],
 "shop/alcohol":[
+"Trgovina alkoholnih pića",
 "dućan pića",
 "dućan s pićem",
 "diskont pića",
-"prodavaonica alkoholnih pića",
-"Prodavaonica alkoholnih pića"
+"prodavaonica alkoholnih pića"
 ],
 "shop/anime":[
 "daki manikura",
@@ -8585,7 +8585,7 @@
 "Trgovina anime/mange"
 ],
 "shop/antiques":[
-"Antikvarnica",
+"Antikvarijat",
 "starine",
 "rabljene knjige",
 "vintage",
@@ -8733,7 +8733,7 @@
 "kanabis"
 ],
 "shop/car":[
-"Prodavaonica automobila",
+"Trgovina automobila",
 "autozastupnik",
 "auto trgovina"
 ],
@@ -8756,7 +8756,7 @@
 "shop/caravan":[
 "kamp prikolice",
 "kamper",
-"Trgovina kampprikolicama"
+"Trgovina kamp prikolica"
 ],
 "shop/carpet":[
 "podne obloge",
@@ -8785,7 +8785,7 @@
 ],
 "shop/chocolate":[
 "Trgovina čokolade",
-"dućan čokolade",
+"trgovina čokolade",
 "čokolaterija",
 "bombonijera"
 ],
@@ -8833,19 +8833,23 @@
 "numizmatika"
 ],
 "shop/computer":[
-"Prodavaonica računala",
-"trgovina računalne opreme"
+"Trgovina računalne opreme",
+"desktop",
+"softver",
+"operativni sustav",
+"hardver",
+"laptop"
 ],
 "shop/confectionery":[
-"Prodavaonica slatkiša",
+"Trgovina slatkiša",
+"prodavaonica slatkiša",
 "slastičarna",
-"trgovina slatkišima",
 "bombonijera"
 ],
 "shop/convenience":[
 "trgovina mješovitom robom",
+"Trgovina mješovite robe",
 "samoposluga",
-"Trgovina mješovitom robom",
 "dućan",
 "trgovina",
 "prodavaonica",
@@ -8854,15 +8858,15 @@
 ],
 "shop/copyshop":[
 "copy dućan",
-"Fotokopiraona",
 "kopiraonica",
+"Fotokopirnica",
 "trgovina za kopiranje"
 ],
 "shop/cosmetics":[
 "make-up",
 "trgovina kozmetike",
 "Prodavaonica kozmetike",
-"trogvina kozmetičkih proizvoda"
+"trgovina kozmetičkih proizvoda"
 ],
 "shop/country_store":[
 "sve za vrt",
@@ -8882,13 +8886,13 @@
 "hobby"
 ],
 "shop/curtain":[
-"trgovina zavjesama",
 "trgovina zastora",
-"Trgovina zavjesa"
+"Trgovina zavjesa",
+"trgovina zavjesa"
 ],
 "shop/dairy":[
 "Trgovina mliječnih proizvoda",
-"prodavaonica mlječnih proizvoda"
+"trgovina mlječnih proizvoda"
 ],
 "shop/deli":[
 "trgovina delikatesne robe",
@@ -8925,14 +8929,14 @@
 "shop/electrical":[
 "Trgovina elektroopreme",
 "elektrotrgovina",
-"trgovina električnom opremom"
+"trgovina električne opreme"
 ],
 "shop/electronics":[
+"Trgovina elektroničke opreme",
 "trgovina elektroničke robe",
 "trgovina elektroničke opreme",
 "prodavaonica elektroničke robe",
 "prodavaonica elektroničke opreme",
-"Prodavaonica elektronike",
 "dućan elektroničke robe",
 "dućan s elektroničkom opremom"
 ],
@@ -8964,7 +8968,7 @@
 "metraža",
 "šivanje",
 "tekstil",
-"Trgovina za tkanine"
+"Trgovina tkaninama"
 ],
 "shop/farm":[
 "voćnjak",
@@ -8992,9 +8996,9 @@
 "trgovina grijaćih tijela"
 ],
 "shop/fishing":[
-"Prodavaonica ribolovne opreme",
 "trgovina ribičke opreme i pribora",
-"ribarska trgovina"
+"ribarska trgovina",
+"Trgovina ribolovne opreme"
 ],
 "shop/flooring":[
 "podne obloge",
@@ -9007,9 +9011,9 @@
 ],
 "shop/florist":[
 "trgovina cvijećem",
-"Cvjećarna",
 "cvjećara",
 "cvjećarna",
+"Cvjećarnica",
 "prodavaonica cvijeća",
 "cvjećarnica"
 ],
@@ -9232,9 +9236,9 @@
 "rasvjetna tijela",
 "fluorescentna rasvjeta",
 "rasvjeta",
-"Prodavaonica rasvjetnih tijela",
 "svjetiljke",
-"žarulje"
+"žarulje",
+"Trgovina rasvjetnih tijela"
 ],
 "shop/locksmith":[
 "popravak ključeva",
@@ -9286,13 +9290,13 @@
 "pametni telefon"
 ],
 "shop/model":[
+"modeli željeznica",
 "modeli brodova",
 "kompleti modela",
 "makete",
 "izrada modela",
 "Trgovina modela",
-"hobby trgovina",
-"modli željeznica"
+"hobby trgovina"
 ],
 "shop/money_lender":[
 "Zalagaonica",
@@ -9300,9 +9304,9 @@
 "lihvar"
 ],
 "shop/motorcycle":[
-"Prodavaonica motocikala",
 "trgovina motocikala",
-"motocikl"
+"motocikl",
+"Trgovina motocikala"
 ],
 "shop/motorcycle_repair":[
 "auto",
@@ -9327,8 +9331,8 @@
 "muzička trgovina"
 ],
 "shop/newsagent":[
-"Kiosk s novinama",
 "novine",
+"Prodavaonica novina",
 "tisak"
 ],
 "shop/nutrition_supplements":[
@@ -9369,7 +9373,7 @@
 ],
 "shop/paint":[
 "skladište boje",
-"Prodavaonica boja",
+"Trgovina boja",
 "boje i lakovi",
 "trgovina boje"
 ],
@@ -9419,7 +9423,6 @@
 "pet shop",
 "prodavaonica za kućne ljubimce",
 "trgovina kućnim ljubimcima",
-"dućan za kućne ljubimce",
 "prodavaonica kućnih ljubimaca",
 "dućan s kućnim ljubimcima",
 "trgovina za kućne ljubimce"
@@ -9641,11 +9644,11 @@
 ],
 "shop/toys":[
 "prodavaonica igračaka",
-"Prodavaonica igračaka",
 "trgovina s igračkama",
 "trgovina igračkama",
 "trgovina igračaka",
-"dućan s igračkama"
+"dućan s igračkama",
+"Trgovina igračaka"
 ],
 "shop/trade":[
 "Trgovačka radnja",
@@ -9718,19 +9721,19 @@
 "blue ray"
 ],
 "shop/video_games":[
-"Prodavaonica video igara",
 "računalne igre",
-"igrice"
+"igrice",
+"Trgovina video igara"
 ],
 "shop/watches":[
-"Trgovina satovima",
 "urar",
+"Trgovina satova",
 "sajdžija",
 "časovničar"
 ],
 "shop/water":[
 "pitka voda",
-"Prodavaonica pitke vode",
+"Trgovina pitke vode",
 "voda u bocama"
 ],
 "shop/water_sports":[
@@ -9764,8 +9767,8 @@
 "Prodavaonica roleta"
 ],
 "shop/wine":[
-"Prodavaonica vina",
 "vino",
+"Trgovina vinima",
 "trgovina vinima"
 ],
 "shop/yes":[
@@ -10494,9 +10497,9 @@
 "dizel"
 ],
 "waterway/lock_gate":[
+"Vrata brodske prevodnice",
 "kanal",
-"vrata ustave",
-"Vrata brane"
+"vrata ustave"
 ],
 "waterway/milestone":[
 "Miljokaz plovnog puta",
@@ -10617,6 +10620,16 @@
 "željeznička postaja",
 "tranzit",
 "željeznica"
+],
+"railway/stop":[
+"željeznička stanica",
+"tračnice",
+"javni tranzit",
+"pruga",
+"Mjesto stajanja vlaka",
+"transport",
+"željeznica",
+"javni prijevoz"
 ],
 "office/travel_agent":[
 "Putnička agencija",

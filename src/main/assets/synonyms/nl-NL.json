@@ -945,7 +945,15 @@
 "terugbrengen"
 ],
 "amenity/loading_dock":[
-"Laadkaai"
+"lossen",
+"dok",
+"laadkaai",
+"laadperron",
+"laaddok",
+"losperron",
+"Laad- en-losdok",
+"laden",
+"losdok"
 ],
 "amenity/lounger":[
 "ligstoel",
@@ -1101,9 +1109,9 @@
 ],
 "amenity/photo_booth":[
 "hokje",
-"Pasfotohokje",
 "kotje",
-"foto"
+"foto",
+"Fotohokje"
 ],
 "amenity/place_of_worship":[
 "kerk",
@@ -2354,8 +2362,8 @@
 ],
 "barrier/toll_booth":[
 "tol",
-"Tolhuisje",
 "tolkantoor",
+"Tolpoortje",
 "betalen",
 "heffing"
 ],
@@ -3514,6 +3522,12 @@
 "Oversteekplaats",
 "oversteken",
 "kruispunt"
+],
+"highway/crossing/informal":[
+"Informele oversteekplaats"
+],
+"highway/crossing/traffic_signals":[
+"Oversteekplaats met verkeerslichten"
 ],
 "highway/crossing/uncontrolled":[
 "Gemarkeerde oversteekplaats",
@@ -8651,6 +8665,10 @@
 "Treinstation",
 "spoorwegstation"
 ],
+"railway/stop":[
+"treinstop",
+"Treinstopplaats"
+],
 "office/travel_agent":[
 "Reisbureau",
 "reisbureau"
@@ -8743,6 +8761,9 @@
 "highway/path/traffic_island_shared":[
 "Vluchtheuvel voor voetgangers en fietsers"
 ],
+"highway/path/crossing/informal":[
+"Informele oversteekplaats"
+],
 "highway/path/crossing/marked":[
 "Gemarkeerde oversteekpaats voor fietsers en voetgangers"
 ],
@@ -8753,6 +8774,9 @@
 "zebrapad",
 "Fiets- en voetgangersoversteekplaats",
 "oversteekplaats"
+],
+"highway/footway/crossing/informal":[
+"Informele oversteekplaats"
 ],
 "highway/footway/crossing/marked":[
 "Gemarkeerde oversteekplaats",

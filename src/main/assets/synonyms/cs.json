@@ -597,21 +597,25 @@
 "blackjack"
 ],
 "amenity/charging_station":[
-"ev",
-"Nabíjecí stanice",
-"elektrický vůz",
-"přebíječka"
+"dobijeci stanice",
+"Dobíjecí stanice elektrovozidel",
+"dobíječka",
+"dobijeci lokalita",
+"nabijeci lokalita",
+"dobíjecí lokalita",
+"nabíjecí lokalita",
+"nabijeci stanice",
+"dobijecka",
+"nabíjecí stanice"
 ],
 "amenity/charging_station/charging_station_bicycle":[
-"nabíječ",
+"nabijeci stanice pro elektrokola",
 "nabíječka akumulátoru elektrokola",
-"elektrokolo",
-"Nabíječka elektrokol",
+"Dobíjecí stanice elektrokol",
 "nabíjecí stanice pro elektrokola",
-"stanice pro elektrokola",
 "nabíječka",
-"elektrické kolo",
-"nabíjecí stanice"
+"nabijecka",
+"dobijeci stanice elektrokol"
 ],
 "amenity/childcare":[
 "denní péče",
@@ -788,7 +792,6 @@
 "amenity/device_charging_station":[
 "Nabíječka mobilních zařízení",
 "nabíječka pro zařízení",
-"nabíjecí stanice pro mobilní zařízení",
 "nabíjecí místo pro telefon",
 "místo pro nabíjení",
 "nabíjecí místo",
@@ -2893,10 +2896,11 @@
 "Dopravní hřiště"
 ],
 "amenity/trolley_bay":[
-"Stanoviště s nákupními vozíky",
 "voziky",
 "stanoviste",
 "vozíky",
+"zavazadla",
+"Stání s vozíky na nákup / zavazadla",
 "nákupní vozíky",
 "nakupni voziky"
 ],
@@ -4447,12 +4451,16 @@
 "vetrani"
 ],
 "craft/insulator":[
+"zatepovani",
 "zateplování",
-"Firma na izolace",
+"zolace",
+"izatepleni",
 "zateplení",
-"izolace"
+"Zateplování budov"
 ],
 "craft/joiner":[
+"truhlar",
+"nabytek",
 "Truhlář",
 "nábytek"
 ],
@@ -5641,8 +5649,11 @@
 "vyjezd"
 ],
 "highway/passing_place":[
-"vyhýbací záliv",
-"Místo k vyhýbání"
+"Místo pro vyhýbání",
+"vyhnutí",
+"vyhybani",
+"vyhnuti",
+"vyhýbání"
 ],
 "highway/path":[
 "cestička",
@@ -7837,12 +7848,11 @@
 "oblouk"
 ],
 "man_made/charge_point":[
-"elektrické vozidlo",
-"ev",
-"dobíjecí bod",
-"Dobíjecí bod EV",
-"dobíjecí stanoviště",
-"nabíjecí stanice"
+"dobijeci bod elektrovozidel",
+"nabijeci bod",
+"Dobíjecí bod elektrovozidel",
+"nabíjecí bod",
+"dobíjecí stanoviště"
 ],
 "man_made/chimney":[
 "dým",
@@ -8622,12 +8632,12 @@
 "elektrické vedení",
 "cedule",
 "síťový kabel",
+"Označník elektrických sítí",
 "označení",
 "identifikátor",
 "deska",
 "tyč",
-"sloupek",
-"Označník energetických sítí"
+"sloupek"
 ],
 "natural":[
 "Přírodní prvek"
@@ -9097,7 +9107,7 @@
 "natural/wetland/reedbed":[
 "orobinec",
 "sitina",
-"rákos",
+"rakosina",
 "Rákosina"
 ],
 "natural/wetland/saltmarsh":[
@@ -9830,21 +9840,26 @@
 "zavěšená kláda"
 ],
 "playground/basketrotator":[
-"Kolotoč (koš)",
-"košík",
-"kolotoč",
-"košíkový kolotoč",
-"koš",
-"koš okolo tyče"
+"Kolotoč s hnízdem",
+"lanovy kolotoc",
+"kolotoč s košem",
+"hnizdo",
+"otočné hnízdo",
+"kolotoc s hnizdem",
+"kolotoc s kosem",
+"lanový kolotoč",
+"hnízdo",
+"otocne hnizdo"
 ],
 "playground/basketswing":[
-"košík",
-"houpačka s košem",
+"houpaci hnizdo",
+"hnizdo",
 "houpací koš",
-"Houpací koš",
+"houpacka",
+"houpaci kos",
 "houpačka",
-"košíková houpačka",
-"koš"
+"hnízdo",
+"Houpací hnízdo"
 ],
 "playground/bridge":[
 "most",
@@ -10330,6 +10345,15 @@
 "rozváděč",
 "Spínače",
 "rozvodna"
+],
+"power/terminal":[
+"připojení k elektrickému vedení",
+"Energetická kotva budovy",
+"elektrický terminál",
+"spojení",
+"připojení",
+"přípojka",
+"elektrická svorka"
 ],
 "power/tower":[
 "Elektrický stožár",
@@ -13558,15 +13582,10 @@
 "průvodce"
 ],
 "tourism/information/route_marker":[
-"vlajka na trase",
-"značka na cestě",
-"kamenná hromada",
-"mohyla",
-"Turistická značka",
-"traťový sloupek",
-"malovaný požár",
-"značka cesty",
-"požár stezky"
+"Malá turistická značka",
+"mala turisticka znacka",
+"turistická značka",
+"turisticka znacka"
 ],
 "tourism/information/terminal":[
 "odjezdy",
@@ -14599,6 +14618,12 @@
 "železnice",
 "hromadná doprava"
 ],
+"railway/stop":[
+"misto zastaveni vlaku",
+"zastavení vlaku",
+"zastaveni vlaku",
+"Místo zastavení vlaku"
+],
 "office/travel_agent":[
 "cestovní kancelář",
 "dovolená",
@@ -15107,15 +15132,13 @@
 "podiatrie"
 ],
 "amenity/charging_station/charging_station_bicycle_designated":[
-"nabíječ",
+"nabijeci stanice pro elektrokola",
 "nabíječka akumulátoru elektrokola",
-"elektrokolo",
-"Nabíječka elektrokol",
+"Dobíjecí stanice elektrokol",
 "nabíjecí stanice pro elektrokola",
-"stanice pro elektrokola",
 "nabíječka",
-"elektrické kolo",
-"nabíjecí stanice"
+"nabijecka",
+"dobijeci stanice elektrokol"
 ],
 "aerialway/station":[
 "veřejná doprava",

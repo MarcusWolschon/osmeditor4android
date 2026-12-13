@@ -3960,11 +3960,11 @@
 "vivienda",
 "casa",
 "fábrica",
-"Edificio",
 "finca",
 "chalet",
 "inmueble",
 "edificación",
+"Edificación",
 "edificio",
 "bloque"
 ],
@@ -4033,13 +4033,13 @@
 ],
 "building/cathedral":[
 "iglesia",
-"Edificio catedral",
+"Edificación de catedral",
 "catedral"
 ],
 "building/chapel":[
 "capilla",
 "iglesia",
-"Edificio capilla"
+"Edificación de capilla"
 ],
 "building/church":[
 "templo",
@@ -4073,9 +4073,9 @@
 ],
 "building/construction":[
 "obra",
-"Edificio en construcción",
 "edificio en construcción",
 "edificio en obras",
+"Edificación en construcción",
 "construcción"
 ],
 "building/cowshed":[
@@ -4163,20 +4163,20 @@
 ],
 "building/hangar":[
 "hangar",
-"Edificio hangar"
+"Edificación de hangar"
 ],
 "building/hospital":[
 "centro de primeros auxilios",
+"Edificación hospitalaria",
 "sanatorio",
-"Edificio hospitalario",
 "hospital",
 "clínica",
 "psiquiátrico"
 ],
 "building/hotel":[
-"edificio hotelero",
-"Edificio hotelero",
-"hotel"
+"Edificación hotelera",
+"hotel",
+"edificación hotelera"
 ],
 "building/house":[
 "vivienda",
@@ -4210,11 +4210,11 @@
 ],
 "building/industrial":[
 "industria",
-"Edificio industrial",
 "fábrica",
 "edificio industrial",
 "factoría",
-"nave industrial"
+"nave industrial",
+"Edificación industrial"
 ],
 "building/kindergarten":[
 "pre primaria",
@@ -4230,12 +4230,12 @@
 "jardín de niños"
 ],
 "building/manufacture":[
-"Edificio de producción industrial"
+"Edificación de producción industrial"
 ],
 "building/mosque":[
-"Edificio de la mezquita",
 "mezquita",
-"edificio de la mezquita"
+"edificio de la mezquita",
+"Edificación de la mezquita"
 ],
 "building/office":[
 "bloque de oficinas",
@@ -4260,16 +4260,16 @@
 "residencias",
 "doméstico",
 "domiciliario",
-"Edificio residencial",
+"Edificación residencial",
 "bloque",
 "monoblock",
 "monoblocks"
 ],
 "building/retail":[
+"Edificación de tiendas comerciales",
 "venta al detalle",
 "edificio de tiendas comerciales",
 "venta al por menor",
-"Edificio de tiendas comerciales",
 "tiendas comerciales"
 ],
 "building/riding_hall":[
@@ -4290,11 +4290,11 @@
 "ruinas",
 "ruina",
 "restos",
-"Edificio en ruinas"
+"Edificación en ruinas"
 ],
 "building/school":[
-"Edificio escolar",
 "edificio colegio",
+"Edificación escolar",
 "escuela",
 "edificio escolar",
 "escolar",
@@ -4337,7 +4337,7 @@
 "yegua"
 ],
 "building/stadium":[
-"Edificio del estadio",
+"Edificación del estadio",
 "edificio del estadio",
 "estadio"
 ],
@@ -4366,12 +4366,12 @@
 ],
 "building/synagogue":[
 "sinagoga",
-"Edificio de la sinagoga"
+"Edificación de la sinagoga"
 ],
 "building/temple":[
+"Edificación del templo",
 "templo",
-"edificio del templo",
-"Edificio del templo"
+"edificio del templo"
 ],
 "building/tent":[
 "Tienda/Carpa permanente",
@@ -4389,7 +4389,7 @@
 "building/train_station":[
 "edificio de estación de tren",
 "edificio de la estación ferroviaria",
-"Edificio de la estación de tren",
+"Edificación de la estación de tren",
 "estructura de estación de tren",
 "edificio principal de la estación"
 ],
@@ -4397,14 +4397,14 @@
 "edificio de transporte público",
 "transporte público",
 "transporte publico",
-"Edificio de transporte público",
+"Edificación de transporte público",
 "terminal"
 ],
 "building/university":[
 "colegio mayor",
-"Edificio universitario",
 "universidad",
 "escuela universitaria",
+"Edificación universitaria",
 "facultad"
 ],
 "building/warehouse":[
@@ -4418,9 +4418,9 @@
 "bodega"
 ],
 "building_part":[
+"Parte de edificación",
 "edificios simples en 3d",
-"techo",
-"Parte de edificio"
+"techo"
 ],
 "cemetery/grave":[
 "tumba",
@@ -5090,7 +5090,7 @@
 "marca de parada de ciclo"
 ],
 "demolished/building":[
-"Edificio recientemente demolido"
+"Edificación demolida recientemente"
 ],
 "disc_golf/basket":[
 "golf",
@@ -5832,7 +5832,7 @@
 "Centro de salud (tipo no especificado)"
 ],
 "highway":[
-"Vía"
+"Elemento de vía"
 ],
 "highway/bridleway":[
 "camino de herradura",
@@ -6707,8 +6707,8 @@
 "piedra fronteriza"
 ],
 "historic/building":[
-"Edificio histórico",
 "histórico",
+"Edificación histórica",
 "edificio"
 ],
 "historic/cannon":[
@@ -11043,6 +11043,12 @@
 "equipo de conmutación",
 "interruptor"
 ],
+"power/terminal":[
+"anclaje de energía del edificio",
+"punto de conexión eléctrica del edificio",
+"anclaje de alimentación eléctrica",
+"Anclaje de energía del edificio"
+],
 "power/tower":[
 "torre de alto voltaje",
 "torre de electricidad",
@@ -14670,11 +14676,11 @@
 "vivienda",
 "casa",
 "fábrica",
-"Edificio",
 "finca",
 "chalet",
 "inmueble",
 "edificación",
+"Edificación",
 "edificio",
 "bloque"
 ],
@@ -14748,6 +14754,15 @@
 "tránsito",
 "vía",
 "Estación de tren"
+],
+"railway/stop":[
+"tren",
+"transporte público",
+"transporte",
+"tránsito",
+"ferrocarril",
+"punto detención",
+"Ubicación de parada del tren"
 ],
 "office/travel_agent":[
 "agencia de turismo",
