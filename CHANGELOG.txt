@@ -1,5 +1,18 @@
 ﻿See https://github.com/MarcusWolschon/osmeditor4android/ for documentation on this version and all changes.
 
+22.2.0:
+
+- Fix typo in proguard file and retain more members (fixes JS console in the release build)
+- Fix help links
+- Add support for unread notifications
+- Add allow toggling changed element highlighting
+- Update root certificates 
+- Update default preset
+- Update imagery from ELI
+- Update synonyms
+- Update tag2link
+- Update translations
+
 22.2.0-1:
 
 - Fix tweak circle creation related parameters and algorithm
