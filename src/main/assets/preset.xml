@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0" version="5.111.0" shortdescription="Default OpenStreetMap Preset for Vespucci and JOSM" description="General purpose OpenStreetMap preset for Vespucci and JOSM, based on the original JOSM version" object_keys="advertising,attraction,area:highway,building:part,cemetery,club,departures_board,disc_golf,golf,ford,harbour,hazard,noexit,indoor,indoormark,playground,pipeline,piste:type,police,public_transport,seamark:type,traffic_calming,traffic_sign,traffic_sign:backward,traffic_sign:forward,marker,mountain_pass,telecom,roller_coaster,climbing,road_marking,disused:amenity,disused:building,disused:highway,disused:leisure,disused:man_made,disused:military,disused:railway,disused:shop,abandoned:amenity,abandoned:building,abandoned:highway,abandoned:leisure,abandoned:man_made,abandoned:military,abandoned:railway,abandoned:shop">
+<presets xmlns="http://josm.openstreetmap.de/tagging-preset-1.0" version="5.113.0" shortdescription="Default OpenStreetMap Preset for Vespucci and JOSM" description="General purpose OpenStreetMap preset for Vespucci and JOSM, based on the original JOSM version" object_keys="advertising,attraction,area:highway,building:part,cemetery,club,departures_board,disc_golf,golf,ford,harbour,hazard,noexit,indoor,indoormark,playground,pipeline,piste:type,police,public_transport,seamark:type,traffic_calming,traffic_sign,traffic_sign:backward,traffic_sign:forward,marker,mountain_pass,telecom,roller_coaster,climbing,road_marking,disused:amenity,disused:building,disused:highway,disused:leisure,disused:man_made,disused:military,disused:railway,disused:shop,abandoned:amenity,abandoned:building,abandoned:highway,abandoned:leisure,abandoned:man_made,abandoned:military,abandoned:railway,abandoned:shop">
 <!--
     Icons have been derived from mainly from
   
@@ -3263,6 +3263,9 @@
                 <reference ref="highway_additional_oneway_lit_width"/>
                 <combo key="foot" text="Pedestrians" values="designated,yes,no" display_values="Designated,Yes,No"/>
                 <check key="segregated" text="Segregated" disable_off="true"/>
+                <label text="For crossing segments"/>
+                <check key="cycleway" text="Crossing" value_on="crossing" disable_off="true"/>
+                <check key="crossing:continuous" text="Continuous crossing"/>
                 <reference ref="footway_accessibility"/>
             </optional>
             <reference ref="path_access_restrictions"/>
@@ -3321,6 +3324,8 @@
                 <text key="width" text="Width (meters)" value_type="dimension_horizontal"/>
                 <reference ref="footway_accessibility"/>
                 <reference ref="handrail"/>
+                <label text="Use with type crossing"/>
+                <check key="crossing:continuous" text="Continuous crossing"/>
             </optional>
             <preset_link preset_name="Arcade"/>
             <preset_link preset_name="Colonnade"/>
@@ -10112,6 +10117,8 @@
                 <optional>
                     <text key="name" text="Name"/>
                     <combo key="handicap" text="Handicap rating" values="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18" value_type="integer"/>
+                    <combo key="handicap:women" text="Womens handicap" values="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18" value_type="integer"/>
+                    <combo key="handicap:men" text="Mens handicap" values="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18" value_type="integer"/>
                 </optional>
             </item> <!-- Hole -->
             <item name="Pin" name_context="golf" icon="icons/png/sport_golf.png" type="node" preset_name_label="true">
@@ -11166,6 +11173,7 @@
             <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true"/>
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true"/>
         </item> <!-- Tower -->
         <item name="Mast" icon="icons/png/poi_mast_22028.png" type="node,closedway" preset_name_label="true">
             <link wiki="Tag:man_made=mast"/>
@@ -11182,6 +11190,7 @@
             <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true"/>
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true"/>
         </item> <!-- Mast -->
         <item name="Utility pole" icon="icons/png/man_made_pole.png" type="node" preset_name_label="true">
             <link wiki="Tag:man_made=utility_pole"/>
@@ -11204,6 +11213,23 @@
                 <text key="operator" text="Operator"/>
                 <reference ref="communication_types"/>
             </optional>
+            <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true"/>
+            <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true"/>
+            <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true"/>
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true"/>
+        </item> <!-- Antenna -->
+        <item name="Satellite dish" icon="icons/png/man_made_satellite_dish.png" type="node,closedway" preset_name_label="true">
+            <link wiki="Tag:man_made=satellite_dish"/>
+            <space/>
+            <key key="man_made" value="satellite_dish"/>
+            <optional>
+                <text key="name" text="Name"/>
+                <text key="height" text="Height (meters)" length="7" value_type="dimension_vertical"/>
+                <text key="operator" text="Operator"/>
+                <reference ref="communication_types"/>
+                <combo key="location" text="Location" values="roof,surface" display_values="Roof,Surface" values_context="power"/>
+            </optional>
+            <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Telescope" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true"/>
@@ -11855,6 +11881,7 @@
             <preset_link preset_name="Antenna" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Mast" text="Similar but different tags:" alternative="true"/>
             <preset_link preset_name="Tower" text="Similar but different tags:" alternative="true"/>
+            <preset_link preset_name="Satellite dish" text="Similar but different tags:" alternative="true"/>
         </item> <!-- Telescope -->
     </group> <!-- Man Made -->
     <group name="Bridges" icon="icons/png/highway_bridge_sp.png">
@@ -15738,7 +15765,7 @@
                 </optional>
                 <reference ref="walking_routes_roles"/>
             </item> <!-- Hiking Route -->
-            <item name="Via ferrata (route)" icon="icons/png/osm_via_ferrata.png" type="relation" preset_name_label="true" name_template="Via ferrata (?{'{name} ' | ''}?{'{ref} ' | ''} '#{special:id}')">
+            <item name="Via Ferrata Route" icon="icons/png/osm_via_ferrata.png" type="relation" preset_name_label="true" name_template="Via ferrata (?{'{name} ' | ''}?{'{ref}' | '#{special:id}'})">               
                 <link wiki="Tag:route=via_ferrata"/>
                 <space/>
                 <key key="type" value="route"/>
