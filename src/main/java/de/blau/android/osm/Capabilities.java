@@ -110,8 +110,8 @@ public class Capabilities {
     @NonNull
     private static List<String> defaultBlacklist() {
         List<String> blacklist = new ArrayList<>();
-        blacklist.add(".*\\.google(apis)?\\..*/(vt|kh)[\\?/].*([xyz]=.*){3}.*");
-        blacklist.add("http://xdworld\\.vworld\\.kr:8080/.*");
+        blacklist.add(".*(//|\\.)google(apis)?\\..*/.*");
+        blacklist.add("https?://xdworld\\.vworld\\.kr[/:].*");
         blacklist.add(".*\\.here\\.com[/:].*");
         return blacklist;
     }
