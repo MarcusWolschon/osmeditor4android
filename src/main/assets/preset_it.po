@@ -25807,7 +25807,7 @@ msgstr "Casa galleggiante"
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:10948(list_entry:display_value|group:Buildings|preset:Building_construction|value:hut)
 msgctxt "building"
 msgid "Hut"
-msgstr "Capanno"
+msgstr "Rifugio"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:10876(list_entry:display_value|group:Buildings|preset:Building|value:industrial)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:10930(list_entry:display_value|group:Buildings|preset:Building_part|value:industrial)

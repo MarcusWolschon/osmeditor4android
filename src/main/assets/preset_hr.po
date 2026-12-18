@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Presets\n"
 "POT-Creation-Date: 2026-12-07 14:54+0100\n"
 "PO-Revision-Date: 2015-06-19 16:53+0000\n"
-"Last-Translator: Ivana, 2026\n"
+"Last-Translator: Matija N, 2025-2026\n"
 "Language-Team: Croatian (http://app.transifex.com/openstreetmap/presets/language/hr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -15576,7 +15576,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:12938(item:name|group:Food|preset:Seafood)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:13874(combo:display_values|group:Other|preset:Wholesale|key:wholesale)
 msgid "Seafood"
-msgstr "Morski plodovi"
+msgstr "Ribarnica"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5235(list_entry:display_value|group:Shipping|preset:Seamark|value:seagrass)
 msgid "Seagrass"

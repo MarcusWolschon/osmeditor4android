@@ -3358,11 +3358,11 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5337(item:name|group:Railway|preset:Bus_Guideway)
 msgid "Bus Guideway"
-msgstr ""
+msgstr "Jalur Bus Terpandu"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6437(item:name|group:Public_Transport_(Legacy)|preset:Bus_Platform)
 msgid "Bus Platform"
-msgstr ""
+msgstr "Peron Bus"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6420(item:name|group:Public_Transport_(Legacy)|preset:Bus_Station)
 msgid "Bus Station"
@@ -3374,7 +3374,7 @@ msgstr "Perhentian Bus"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3946(item:name|group:Barriers|preset:Bus_Trap)
 msgid "Bus Trap"
-msgstr ""
+msgstr "Perangkap Jalur Bus"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:2853(multiselect:text|group:Lane_attributes|preset:Single_direction_roads|key:bus:lanes)
 msgid "Bus lane access"
@@ -4018,7 +4018,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5710(item:name|group:Car|preset:Charging_Station)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5730(item:name|group:Car|preset:Charging_Station)
 msgid "Charging Station"
-msgstr ""
+msgstr "Stasiun Pengisian Daya"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3017(list_entry:short_description|preset:Street_parking_both_sides|value:charging_only)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3077(list_entry:short_description|preset:Street_parking_right-hand_side|value:charging_only)
@@ -5264,7 +5264,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:13756(item:name|group:Other|preset:Department_Store)
 msgid "Department Store"
-msgstr ""
+msgstr "Toserba"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:2168(multiselect:text|key:departures_board)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6595(item:name|preset:Departures_board)
@@ -5447,7 +5447,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:9862(item:name|group:Facilities|preset:Device_Charging_Station)
 msgid "Device Charging Station"
-msgstr ""
+msgstr "Stasiun Pengisian Daya Gawai"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:208(list_entry:short_description|value:diagonal)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:211(list_entry:short_description|value:diagonal)
@@ -6297,7 +6297,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:11117(combo:display_values|group:Indoor_elements|preset:Room|key:room)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:15582(role:text|group:Relations|preset:Building|key:entrance)
 msgid "Entrance"
-msgstr ""
+msgstr "Pintu Masuk"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:4191(item:name|group:Barriers|preset:Entrance_(Barrier_Opening))
 msgid "Entrance (Barrier Opening)"
@@ -9566,7 +9566,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5306(item:name|group:Railway|preset:Light_Rail)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6148(check:text|group:Public_Transport|preset:Stop_Position|key:light_rail)
 msgid "Light Rail"
-msgstr ""
+msgstr "Kereta Api Ringan"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5199(list_entry:display_value|group:Shipping|preset:Seamark|value:light_float)
 msgid "Light float"
@@ -10833,7 +10833,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3853(item:name|group:Barriers|preset:Motorcycle_Barrier)
 msgid "Motorcycle Barrier"
-msgstr ""
+msgstr "Pembatas Sepeda Motor"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5860(item:name|group:Motorcycle|preset:Motorcycle_Dealer)
 msgid "Motorcycle Dealer"
@@ -12695,7 +12695,7 @@ msgstr "Parkir dan Naik"
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:4586(list_entry:display_value|group:Road_markings|preset:Symbol|value:parking)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5590(item:name|group:Car|preset:Parking)
 msgid "Parking"
-msgstr ""
+msgstr "Tempat Parkir"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:2735(item:name|group:Streets|preset:Parking_Aisle)
 msgid "Parking Aisle"
@@ -13366,7 +13366,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:8221(item:name|group:Culture|preset:Planetarium)
 msgid "Planetarium"
-msgstr ""
+msgstr "Planetarium"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:14196(list_entry:short_description|preset:Vending_Machine|value:public_transport_plans)
 msgid "Plans (public transport)"
@@ -13450,7 +13450,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6115(role:text|group:Public_Transport|preset:Stop_Area|key:platform)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6155(item:name|group:Public_Transport|preset:Platform)
 msgid "Platform"
-msgstr ""
+msgstr "Peron"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3352(checkgroup:text|group:Ways|preset:Steps)
 msgid "Platform lift details"
@@ -13726,7 +13726,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:12510(item:name|preset:Power_Cable)
 msgid "Power Cable"
-msgstr ""
+msgstr "Kabel Listrik"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:12344(item:name|preset:Power_Compensator)
 msgid "Power Compensator"
@@ -13770,7 +13770,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:12319(item:name|preset:Power_Switch)
 msgid "Power Switch"
-msgstr ""
+msgstr "Saklar Listrik"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:12293(item:name|preset:Power_Switchgear)
 msgid "Power Switchgear"
@@ -14272,11 +14272,11 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:15968(item:name|preset:Railway_Route)
 msgid "Railway Route"
-msgstr ""
+msgstr "Rute Jalur Kereta Api"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5430(item:name|group:Railway|preset:Railway_Signal)
 msgid "Railway Signal"
-msgstr ""
+msgstr "Sinyal Kereta Api"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5419(item:name|group:Railway|preset:Railway_Switch)
 msgid "Railway Switch"
@@ -15133,7 +15133,7 @@ msgstr "Rute"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6084(item:name|group:Public_Transport|preset:Route_Master)
 msgid "Route Master"
-msgstr ""
+msgstr "Master Rute"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:16019(item:name|preset:Route_Network)
 msgid "Route Network"
@@ -15171,7 +15171,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:15727(group:name|group:Routes)
 msgid "Routes"
-msgstr ""
+msgstr "Rute"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:7190(checkgroup:text|group:Tourism|preset:Route_marker)
 msgid "Routes shown for"
@@ -16815,7 +16815,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3470(item:name|group:Waypoints|preset:Stop)
 msgid "Stop"
-msgstr ""
+msgstr "perhentian"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6100(item:name|group:Public_Transport|preset:Stop_Area)
 msgid "Stop Area"
@@ -17149,7 +17149,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:154(combo:text|key:surface)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:4917(combo:text|group:Water|preset:Beach|key:surface)
 msgid "Surface"
-msgstr ""
+msgstr "Lahan di Permukaan Tanah"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:4918(multiselect:display_values|group:Water|preset:Beach|key:sport)
 msgid "Surfing"
@@ -17712,7 +17712,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6308(item:name|group:Public_Transport|preset:Ticket_Validator)
 msgid "Ticket Validator"
-msgstr ""
+msgstr "Pengecek Tiket"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:14197(list_entry:short_description|preset:Vending_Machine|value:public_transport_tickets)
 msgid "Tickets (public transport)"
@@ -18170,7 +18170,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6273(check:text|group:Public_Transport|preset:Subway_platform|key:tram)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6322(combo:display_values|group:Public_Transport_(Legacy)|preset:Public_transport_route_(Legacy)|key:route)
 msgid "Tram"
-msgstr ""
+msgstr "Trem"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6412(item:name|group:Public_Transport_(Legacy)|preset:Tram_Stop)
 msgid "Tram Stop"
@@ -18216,7 +18216,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:16726(combo:display_values|group:Offices|preset:Government|key:government)
 msgid "Transportation"
-msgstr ""
+msgstr "Transportasi"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:2185(checkgroup:text)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6170(checkgroup:text|group:Public_Transport|preset:Bus_station)
@@ -19142,7 +19142,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:15788(item:name|group:Routes|preset:Walking_Route)
 msgid "Walking Route"
-msgstr ""
+msgstr "Rute Berjalan Kaki"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:16003(list_entry:display_value|preset:Superroute|value:foot)
 msgid "Walking route"
@@ -20862,7 +20862,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:93(combo:text|key:surface)
 msgctxt "surface"
 msgid "Surface"
-msgstr ""
+msgstr "Lahan di Permukaan Tanah"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:104(list_entry:short_description|value:unhewn_cobblestone)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:266(list_entry:short_description|value:unhewn_cobblestone)
@@ -21428,7 +21428,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6389(item:name|group:Public_Transport_(Legacy)|preset:Station)
 msgctxt "railway"
 msgid "Station"
-msgstr ""
+msgstr "Stasiun"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6254(item:name|group:Public_Transport|preset:Subway_station)
 msgctxt "railway"
@@ -21748,7 +21748,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:8818(combo:text|group:Emergency|preset:Emergency_ward_entrance|key:entrance)
 msgctxt "entrance"
 msgid "Entrance"
-msgstr ""
+msgstr "Pintu Masuk"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:11039(combo:display_values|preset:Entrance|key:entrance)
 msgctxt "entrance"
@@ -23968,7 +23968,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5648(list_entry:display_value|group:Car|preset:Parking_Entrance/Exit|value:surface)
 msgctxt "parking"
 msgid "Surface"
-msgstr ""
+msgstr "Lahan di Permukaan Tanah"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3037(list_entry:short_description|preset:Street_parking_both_sides|value:ticket)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3097(list_entry:short_description|preset:Street_parking_right-hand_side|value:ticket)
@@ -24554,7 +24554,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:1415(combo:display_values|key:location)
 msgctxt "power"
 msgid "Platform"
-msgstr ""
+msgstr "Peron"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:1510(combo:text|key:design)
 msgctxt "power"
@@ -25963,7 +25963,7 @@ msgstr "Bangunan Tambahan"
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:1866(combo:display_values|key:building:use)
 msgctxt "building"
 msgid "Parking"
-msgstr ""
+msgstr "Tempat Parkir"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:10876(list_entry:display_value|group:Buildings|preset:Building|value:pavilion)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:10930(list_entry:display_value|group:Buildings|preset:Building_part|value:pavilion)
@@ -26316,7 +26316,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:1866(combo:display_values|key:building:use)
 msgctxt "building"
 msgid "Transportation"
-msgstr ""
+msgstr "Transportasi"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:10876(list_entry:display_value|group:Buildings|preset:Building|value:university)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:10930(list_entry:display_value|group:Buildings|preset:Building_part|value:university)
@@ -26426,7 +26426,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:4641(combo:display_values|group:Water|preset:Canal|key:usage)
 msgctxt "usage"
 msgid "Transportation"
-msgstr ""
+msgstr "Transportasi"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:1957(multiselect:text|key:usage)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:4641(combo:text|group:Water|preset:Canal|key:usage)
@@ -26657,7 +26657,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:6347(list_entry:display_value|group:Public_Transport_(Legacy)|preset:Public_transport_route_(Legacy)_(Ferry)|value:bus_guideway)
 msgctxt "Highway"
 msgid "Bus Guideway"
-msgstr ""
+msgstr "Jalur Bus Terpandu"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:2135(list_entry:display_value|value:busway)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:2782(list_entry:display_value|group:Streets|preset:Road_construction|value:busway)
@@ -27923,7 +27923,7 @@ msgstr "Ya"
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5567(item:name|group:Aerialway|preset:Station)
 msgctxt "aerialway"
 msgid "Station"
-msgstr ""
+msgstr "Stasiun"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:5757(check:text|group:Car|preset:Car_Wash|key:automated)
 msgctxt "car_wash"
@@ -28634,7 +28634,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:7814(list_entry:display_value|group:Playground_equipment|preset:Playground_equipment|value:platform)
 msgctxt "leisure"
 msgid "Platform"
-msgstr ""
+msgstr "Peron"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:7714(check:text|group:Leisure|preset:Playground|key:playground:playhouse)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:7815(list_entry:display_value|group:Playground_equipment|preset:Playground_equipment|value:playhouse)
@@ -28856,7 +28856,7 @@ msgstr ""
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:7444(list_entry:display_value|group:Leisure|preset:Roller_coaster_components|value:station)
 msgctxt "leisure"
 msgid "Station"
-msgstr ""
+msgstr "Stasiun"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:7741(check:text|group:Leisure|preset:Playground|key:playground:stepping_post)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:7842(list_entry:display_value|group:Playground_equipment|preset:Playground_equipment|value:stepping_post)

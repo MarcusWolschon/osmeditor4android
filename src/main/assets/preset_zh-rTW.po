@@ -4276,7 +4276,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:11117(combo:display_values|group:Indoor_elements|preset:Room|key:room)
 msgid "Classroom"
-msgstr ""
+msgstr "教室"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:140(list_entry:display_value|value:clay)
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:154(combo:display_values|key:surface)
@@ -10264,7 +10264,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:15775(combo:text|group:Routes|preset:Via_Ferrata_Route|key:via_ferrata_scale)
 msgid "Maximum scale (Hüsler)"
-msgstr ""
+msgstr "最大重量 (Hüsler)"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:4370(text:long_text|group:Access_Restrictions|preset:Heavy_Goods_Vehicle|key:maxspeed:hgv:forward)
 msgid ""
@@ -18979,7 +18979,7 @@ msgstr ""
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:15768(item:name|group:Routes|preset:Via_Ferrata_Route)
 msgid "Via Ferrata Route"
-msgstr ""
+msgstr "鐵索攀岩路線"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3398(item:name|group:Ways|preset:Via_ferrata)
 msgid "Via ferrata"
@@ -18987,7 +18987,7 @@ msgstr "飛拉達"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:15768(item:name_template|group:Routes|preset:Via_Ferrata_Route)
 msgid "Via ferrata (?{'{name} ' | ''}?{'{ref}' | '#{special:id}'})"
-msgstr ""
+msgstr "鐵索攀岩路線 (?{'{name} ' | ''}?{'{ref}' | '#{special:id}'})"
 
 #: C:\Users\simon\git\beautified-JOSM-preset\build\temp/v4.xml:3451(check:text|group:Waypoints|preset:Traffic_Signal|key:traffic_signals:vibration)
 msgid "Vibration"
