@@ -199,89 +199,91 @@ public class MergeAction {
         Way w2 = (Way) mergeFrom;
 
         delegator.validateWayNodeCount(w1.nodeCount() + w2.nodeCount());
-
-        // undo - w1 way saved here, w2 way will not be changed directly and will be saved in removeWay
         delegator.dirty();
-        delegator.getUndo().save(w1);
-        delegator.removeWay(w2); // have to do this here because otherwise the way will be saved with potentially
-                                 // reversed tags
+        final UndoStorage undo = delegator.getUndo();
+        undo.save(w1);
+        undo.save(w2);
 
         List<Node> newNodes = new ArrayList<>(w2.getNodes());
         boolean atBeginning;
         List<Result> reverseResults = null;
-        if (w1.getFirstNode().equals(w2.getFirstNode())) {
-            // Result: f3 f2 f1 (f0=)i0 i1 i2 i3 (f0 = 0th node of w2, i1 = 1st node of w1)
-            atBeginning = true;
-            // check for direction dependent tags
-            Map<String, String> dirTags = Reverse.getDirectionDependentTags(w2);
-            if (!dirTags.isEmpty()) {
-                Reverse.reverseDirectionDependentTags(w2, dirTags, true);
-                mergeResult.addIssue(ReverseIssue.TAGS_REVERSED);
-            }
-            if (w2.notReversable()) {
-                mergeResult.addIssue(MergeIssue.NOTREVERSABLE);
-            }
-            Collections.reverse(newNodes);
-            newNodes.remove(newNodes.size() - 1); // remove "last" (originally first) node after reversing
-            reverseResults = delegator.reverseWayNodeTags(newNodes); // needs to happen after end node removal
-        } else if (w1.getLastNode().equals(w2.getFirstNode())) {
-            // Result: i0 i1 i2 i3(=f0) f1 f2 f3
-            atBeginning = false;
-            newNodes.remove(0);
-        } else if (w1.getFirstNode().equals(w2.getLastNode())) {
-            // Result: f0 f1 f2 (f3=)i0 i1 i2 i3
-            atBeginning = true;
-            newNodes.remove(newNodes.size() - 1);
-        } else if (w1.getLastNode().equals(w2.getLastNode())) {
-            // Result: i0 i1 i2 i3(=f3) f2 f1 f0
-            atBeginning = false;
-            // check for direction dependent tags
-            Map<String, String> dirTags = Reverse.getDirectionDependentTags(w2);
-            if (!dirTags.isEmpty()) {
-                Reverse.reverseDirectionDependentTags(w2, dirTags, true);
-                mergeResult.addIssue(ReverseIssue.TAGS_REVERSED);
-            }
-            if (w2.notReversable()) {
-                mergeResult.addIssue(MergeIssue.NOTREVERSABLE);
-            }
-            newNodes.remove(newNodes.size() - 1); // remove last node before reversing
-            reverseResults = delegator.reverseWayNodeTags(newNodes); // needs to happen after end node removal
-            Collections.reverse(newNodes);
-        } else {
-            throw new OsmIllegalOperationException("attempted to merge non-mergeable nodes. this is a bug.");
-        }
 
-        // merge tags (after any reversal has been done)
-        Map<String, String> mergedTags = mergeTags(w1, w2);
-        // special handling for metric tags
-        for (Entry<String, String> entry : mergedTags.entrySet()) {
-            String k = entry.getKey();
-            if (Tags.isWayMetric(k)) {
-                mergeResult.addIssue(MergeIssue.MERGEDMETRIC);
-                String[] s = splitValue(entry.getValue());
-                if (s.length >= 2) {
-                    try {
-                        mergedTags.put(k, Tags.KEY_DURATION.equals(k) ? Duration.toString(Duration.parse(s[0]) + Duration.parse(s[1]))
-                                : Integer.toString(Integer.parseInt(s[0]) + Integer.parseInt(s[1])));
-                    } catch (NumberFormatException nfe) {
-                        // ignore issue will be set below
+        try {
+            delegator.lockWrites();
+            if (w1.getFirstNode().equals(w2.getFirstNode())) {
+                // Result: f3 f2 f1 (f0=)i0 i1 i2 i3 (f0 = 0th node of w2, i1 = 1st node of w1)
+                atBeginning = true;
+                // check for direction dependent tags
+                Map<String, String> dirTags = Reverse.getDirectionDependentTags(w2);
+                if (!dirTags.isEmpty()) {
+                    Reverse.reverseDirectionDependentTags(w2, dirTags, true);
+                    mergeResult.addIssue(ReverseIssue.TAGS_REVERSED);
+                }
+                if (w2.notReversable()) {
+                    mergeResult.addIssue(MergeIssue.NOTREVERSABLE);
+                }
+                Collections.reverse(newNodes);
+                newNodes.remove(newNodes.size() - 1); // remove "last" (originally first) node after reversing
+                reverseResults = delegator.reverseWayNodeTags(newNodes); // needs to happen after end node removal
+            } else if (w1.getLastNode().equals(w2.getFirstNode())) {
+                // Result: i0 i1 i2 i3(=f0) f1 f2 f3
+                atBeginning = false;
+                newNodes.remove(0);
+            } else if (w1.getFirstNode().equals(w2.getLastNode())) {
+                // Result: f0 f1 f2 (f3=)i0 i1 i2 i3
+                atBeginning = true;
+                newNodes.remove(newNodes.size() - 1);
+            } else if (w1.getLastNode().equals(w2.getLastNode())) {
+                // Result: i0 i1 i2 i3(=f3) f2 f1 f0
+                atBeginning = false;
+                // check for direction dependent tags
+                Map<String, String> dirTags = Reverse.getDirectionDependentTags(w2);
+                if (!dirTags.isEmpty()) {
+                    Reverse.reverseDirectionDependentTags(w2, dirTags, true);
+                    mergeResult.addIssue(ReverseIssue.TAGS_REVERSED);
+                }
+                if (w2.notReversable()) {
+                    mergeResult.addIssue(MergeIssue.NOTREVERSABLE);
+                }
+                newNodes.remove(newNodes.size() - 1); // remove last node before reversing
+                reverseResults = delegator.reverseWayNodeTags(newNodes); // needs to happen after end node removal
+                Collections.reverse(newNodes);
+            } else {
+                throw new OsmIllegalOperationException("attempted to merge non-mergeable nodes. this is a bug.");
+            }
+
+            // merge tags (after any reversal has been done)
+            Map<String, String> mergedTags = mergeTags(w1, w2);
+            // special handling for metric tags
+            for (Entry<String, String> entry : mergedTags.entrySet()) {
+                String k = entry.getKey();
+                if (Tags.isWayMetric(k)) {
+                    mergeResult.addIssue(MergeIssue.MERGEDMETRIC);
+                    String[] s = splitValue(entry.getValue());
+                    if (s.length >= 2) {
+                        try {
+                            mergedTags.put(k, Tags.KEY_DURATION.equals(k) ? Duration.toString(Duration.parse(s[0]) + Duration.parse(s[1]))
+                                    : Integer.toString(Integer.parseInt(s[0]) + Integer.parseInt(s[1])));
+                        } catch (NumberFormatException nfe) {
+                            // ignore issue will be set below
+                        }
                     }
                 }
             }
-        }
-        checkForMergedTags(w1.getTags(), w2.getTags(), mergedTags, mergeResult);
-        delegator.setTags(w1, mergedTags);
+            checkForMergedTags(w1.getTags(), w2.getTags(), mergedTags, mergeResult);
+            delegator.setTags(w1, mergedTags);
 
-        w1.addNodes(newNodes, atBeginning);
-        w1.updateState(OsmElement.STATE_MODIFIED);
-        try {
-            delegator.lockWrites();
+            w1.addNodes(newNodes, atBeginning);
+            w1.updateState(OsmElement.STATE_MODIFIED);
+            // this has to be done before w2 is deleted
+            mergeElementsRelations(w1, w2);
+
             delegator.getApiStorage().insertElementSafe(w1);
+            delegator.removeWay(w2);
         } finally {
             delegator.unlockWrites();
         }
         delegator.onElementChanged(null, w1);
-        mergeElementsRelations(w1, w2);
 
         mergeResult.setElement(w1);
 
