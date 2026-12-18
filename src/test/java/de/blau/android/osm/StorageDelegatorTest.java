@@ -770,6 +770,76 @@ public class StorageDelegatorTest {
     }
 
     /**
+     * Split way then merge merged way should be a relation member
+     */
+    @Test
+    public void mergeWayWithRelation1() {
+        StorageDelegator d = new StorageDelegator();
+        Way w = DelegatorUtil.addWayToStorage(d, false);
+        SortedMap<String, String> tags = new TreeMap<>(w.getTags());
+        tags.put(Tags.KEY_HIGHWAY, "residential");
+        w.setTags(tags);
+        Way temp = (Way) d.getOsmElement(Way.NAME, w.getOsmId());
+        assertNotNull(temp);
+        Node n = w.getNodes().get(2);
+
+        List<Result> splitResult = d.splitAtNode(w, n, true);
+        assertNotNull(splitResult);
+        assertFalse(splitResult.isEmpty());
+        Way newWay = (Way) splitResult.get(0).getElement();
+
+        Relation r = newWay.getParentRelations().getFirst();
+        newWay.removeParentRelation(r);
+        r.removeMember(r.getMember(newWay));
+
+        assertNull(r.getMember(newWay));
+        assertNotNull(r.getMember(w));
+
+        MergeAction action = new MergeAction(d, w, newWay, null);
+        List<Result> result = action.mergeWays();
+        assertFalse(result.isEmpty());
+        w = (Way) result.get(0).getElement();
+        assertNotNull(w.getParentRelations());
+        assertFalse(w.getParentRelations().isEmpty());
+        assertEquals(r, w.getParentRelations().get(0));
+    }
+
+    /**
+     * Split way then merge merged way should be a relation member
+     */
+    @Test
+    public void mergeWayWithRelation2() {
+        StorageDelegator d = new StorageDelegator();
+        Way w = DelegatorUtil.addWayToStorage(d, false);
+        SortedMap<String, String> tags = new TreeMap<>(w.getTags());
+        tags.put(Tags.KEY_HIGHWAY, "residential");
+        w.setTags(tags);
+        Way temp = (Way) d.getOsmElement(Way.NAME, w.getOsmId());
+        assertNotNull(temp);
+        Node n = w.getNodes().get(2);
+
+        List<Result> splitResult = d.splitAtNode(w, n, true);
+        assertNotNull(splitResult);
+        assertFalse(splitResult.isEmpty());
+        Way newWay = (Way) splitResult.get(0).getElement();
+
+        Relation r = newWay.getParentRelations().getFirst();
+        newWay.removeParentRelation(r);
+        r.removeMember(r.getMember(newWay));
+
+        assertNull(r.getMember(newWay));
+        assertNotNull(r.getMember(w));
+
+        MergeAction action = new MergeAction(d, newWay, w, null);
+        List<Result> result = action.mergeWays();
+        assertFalse(result.isEmpty());
+        w = (Way) result.get(0).getElement();
+        assertNotNull(w.getParentRelations());
+        assertFalse(w.getParentRelations().isEmpty());
+        assertEquals(r, w.getParentRelations().get(0));
+    }
+
+    /**
      * Merge two nodes
      */
     @Test
