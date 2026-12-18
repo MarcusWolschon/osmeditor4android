@@ -277,8 +277,8 @@ android {
  
     defaultConfig {
         applicationId "de.blau.android"
-        versionCode 3601
-        versionName "22.2.0.0"
+        versionCode 3602
+        versionName "22.2.1.0"
         resValue "string", "app_version", versionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }

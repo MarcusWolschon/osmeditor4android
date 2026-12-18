@@ -1,5 +1,11 @@
 ﻿See https://github.com/MarcusWolschon/osmeditor4android/ for documentation on this version and all changes.
 
+22.2.1:
+
+- Fix issue with relation membership sometimes being lost when merging ways.
+- Update default imagery blacklist
+- Update translations
+
 22.2.0:
 
 - Fix typo in proguard file and retain more members (fixes JS console in the release build)
