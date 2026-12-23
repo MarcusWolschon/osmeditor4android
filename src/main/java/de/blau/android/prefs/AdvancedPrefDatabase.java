@@ -1975,17 +1975,18 @@ public class AdvancedPrefDatabase extends SQLiteOpenHelper implements AutoClosea
      *
      */
     private StyleConfiguration getActiveStyle(@NonNull SQLiteDatabase db) {
-        Cursor dbresult = db.query(STYLES_TABLE, new String[] { ID_COL, NAME_COL, DESCRIPTION_COL, VERSION_COL, URL_COL, LASTUPDATE_COL, CUSTOM_COL },
-                ACTIVE_COL + " = 1", null, null, null, null);
-        if (!dbresult.moveToFirst()) {
-            Log.w(DEBUG_TAG, "No active style configuration found");
-            return null;
-        }
-        StyleConfiguration result = new StyleConfiguration(dbresult.getString(0), dbresult.getString(1), dbresult.getString(2), dbresult.getString(3),
+        try (Cursor dbresult = db.query(STYLES_TABLE, new String[] { ID_COL, NAME_COL, DESCRIPTION_COL, VERSION_COL, URL_COL, LASTUPDATE_COL, CUSTOM_COL },
+                ACTIVE_COL + " = 1", null, null, null, null)) {
+            if (!dbresult.moveToFirst()) {
+                Log.w(DEBUG_TAG, "No active style configuration found");
+                return null;
+            }
+            StyleConfiguration result = new StyleConfiguration(dbresult.getString(0), dbresult.getString(1), dbresult.getString(2), dbresult.getString(3),
                 dbresult.getString(4), dbresult.getString(5), dbresult.getInt(6) == 1);
-        result.setActive(true);
-        Log.i(DEBUG_TAG, "getActiveStyle " + result.name);
-        return result;
+            result.setActive(true);
+            Log.i(DEBUG_TAG, "getActiveStyle " + result.name);
+            return result;
+        }
     }
 
     /**
