@@ -148,6 +148,8 @@ public abstract class AbstractReviewDialog extends MaxHeightDialogFragment {
         changesView.setAdapter(adapter);
 
         new ExecutorTask<Void, Void, Void>() {
+            final ValidatorArrayAdapter validatorAdapter = (ValidatorArrayAdapter) changesView.getAdapter();
+            
             @Override
             protected void onPreExecute() {
                 Progress.showDialog(getActivity(), Progress.PROGRESS_UPDATING, PROGRESS_STATUS_TAG);
@@ -158,7 +160,6 @@ public abstract class AbstractReviewDialog extends MaxHeightDialogFragment {
 
             @Override
             protected Void doInBackground(Void nothing) {
-                final ValidatorArrayAdapter validatorAdapter = (ValidatorArrayAdapter) changesView.getAdapter();
                 final ChangedElement[] changes = validatorAdapter.elements;
                 revalidate(activity, validator, changes);
                 Arrays.sort(changes, comparator);
@@ -166,8 +167,7 @@ public abstract class AbstractReviewDialog extends MaxHeightDialogFragment {
                     for (ChangedElement e : changes) {
                         e.selected = s.isSelected(e.element);
                     }
-                }
-                validatorAdapter.notifyDataSetChanged();
+                }              
                 return null;
             }
 
@@ -179,6 +179,7 @@ public abstract class AbstractReviewDialog extends MaxHeightDialogFragment {
 
             @Override
             protected void onPostExecute(Void ignored) {
+                validatorAdapter.notifyDataSetChanged();
                 Progress.dismissDialog(getActivity(), Progress.PROGRESS_UPDATING, PROGRESS_STATUS_TAG);
                 if (postAsync != null) {
                     postAsync.run();
