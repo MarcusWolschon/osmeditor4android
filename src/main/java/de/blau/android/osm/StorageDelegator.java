@@ -2792,13 +2792,18 @@ public class StorageDelegator implements Serializable, Exportable, DataStorage {
                     }
                 }
             }
-            for (RelationMember rm : memberList) {
-                final OsmElement memberElement = processed.get(rm.getElement());
+        }
+        for (RelationMember rm : memberList) {
+            final OsmElement memberElement = deep ? processed.get(rm.getElement()) : rm.getElement();
+            if (memberElement == null) {
+                newRelation.addMember(new RelationMember(rm.getType(), rm.getRef(), rm.getRole()));
+            } else {
                 newRelation.addMember(new RelationMember(rm.getRole(), memberElement));
                 memberElement.addParentRelation(newRelation);
             }
-        } else {
-            newRelation.addMembers(memberList, true);
+        }
+        if (insert) {
+            insertElementSafe(newRelation);
         }
         processed.put(r, newRelation);
         return newRelation;
