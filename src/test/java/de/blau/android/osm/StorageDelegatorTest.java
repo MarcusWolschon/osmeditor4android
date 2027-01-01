@@ -243,6 +243,8 @@ public class StorageDelegatorTest {
         assertEquals(1, duplicates.size());
         assertTrue(duplicates.get(0) instanceof Relation);
         Relation dup = (Relation) duplicates.get(0);
+        assertNotNull(d.getOsmElement(dup.getName(), dup.getOsmId()));
+        assertNotNull(d.getApiStorage().getOsmElement(dup.getName(), dup.getOsmId()));
         assertNotEquals(r, dup);
         assertEquals(r.getMemberCount(), dup.getMemberCount());
         List<RelationMember> originalMembers = r.getMembers();
@@ -276,6 +278,25 @@ public class StorageDelegatorTest {
             return;
         }
         fail("should have thrown an exception");
+    }
+    
+    /**
+     * Test shallow duplication with missing member
+     */
+    @Test
+    public void duplicateRelation3() {
+        StorageDelegator d = new StorageDelegator();
+        Way w = DelegatorUtil.addWayToStorage(d, true);
+        final Relation r = w.getParentRelations().get(0);
+        r.addMember(new RelationMember(Way.NAME, -11111, ""));
+        d.insertElementSafe(r);       
+        List<OsmElement> duplicates = d.duplicate(Util.wrapInList(r), false);
+        assertEquals(1, duplicates.size());
+        assertTrue(duplicates.get(0) instanceof Relation);
+        Relation dup = (Relation) duplicates.get(0);
+        assertNotNull(d.getOsmElement(dup.getName(), dup.getOsmId()));
+        assertNotNull(d.getApiStorage().getOsmElement(dup.getName(), dup.getOsmId()));
+        assertTrue(w.getParentRelations().contains(dup));
     }
 
     /**
